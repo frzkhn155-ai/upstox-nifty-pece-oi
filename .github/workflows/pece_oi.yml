@@ -28,7 +28,7 @@ jobs:
   pece-oi:
     name: Run PE-CE OI engine
     runs-on: ubuntu-latest
-    timeout-minutes: 370
+    timeout-minutes: 360
 
     steps:
       - name: Market pre-check
@@ -98,9 +98,12 @@ jobs:
           HTTPS_PROXY: ${{ secrets.UPSTOX_PROXY_URL }}
           HTTP_PROXY: ${{ secrets.UPSTOX_PROXY_URL }}
           TZ: Asia/Kolkata
+          OPTION_EXPIRY: ${{ inputs.option_expiry }}
+          FUTURE_EXPIRY: ${{ inputs.future_expiry }}
         run: |
           set -o pipefail
-          python -u pece_oi_live.py 2>&1 | tee pece_console.log
+          # Stop before the 6h runner limit so the summary and logs are still saved.
+          timeout --signal=INT 350m python -u pece_oi_live.py 2>&1 | tee pece_console.log
 
       - name: Commit logs
         if: always() && steps.precheck.outputs.should_run == 'true'
@@ -114,7 +117,7 @@ jobs:
             echo "No log changes"
           else
             git commit -m "logs: pece session $(date +'%Y-%m-%d') [run ${{ github.run_id }}]"
-            git push
+            git pull --rebase && git push
           fi
 
       - name: Artifact

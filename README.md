@@ -20,6 +20,8 @@ Does **not** place broker orders — signals and P&L are logged (paper-style acc
 export UPSTOX_TOKEN="your_token_here"   # expires daily ~03:30 IST
 ```
 
+On Android (Pydroid3) you can instead put the token alone in `upstox_token.txt` beside the script.
+
 Never commit a real token. Same secret name as the LuxAlgo multi-TF / commodity repos.
 
 ## Run
@@ -40,7 +42,7 @@ CSV for the day is written next to the script: `live_pe_ce_YYYY-MM-DD.csv` (resu
 
 ## GitHub Actions
 
-Workflow **PE-CE OI Live** (manual): paper-style run during market hours using secret `UPSTOX_TOKEN`. Optional `UPSTOX_PROXY_URL` for geo/IP.
+Workflow **PE-CE OI Live** (manual): paper-style run during market hours using secret `UPSTOX_TOKEN`. Optional `UPSTOX_PROXY_URL` for geo/IP. Start it around 09:25–09:30 IST: the run stops after 350 minutes, and the forced exit is at 15:18.
 
 ## Disclaimer
 
