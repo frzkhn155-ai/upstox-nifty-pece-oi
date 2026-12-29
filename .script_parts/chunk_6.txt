@@ -1,0 +1,9 @@
+)
+            print(f"Total Gross: {total:+.1f} pts (INR {total * LOT_SIZE:+,.0f})")
+        else:
+            print("No trades triggered today.")
+        print("=" * 42)
+
+
+if __name__ == "__main__":
+    main()
