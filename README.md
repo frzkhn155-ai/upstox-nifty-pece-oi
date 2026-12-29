@@ -1,2 +1,47 @@
-# upstox-nifty-pece-oi
-NIFTY PE-CE OI change strategy with futures confirmation via Upstox API (live poll + pure-Python signal engine)
+# Upstox NIFTY PE-CE OI Live Strategy
+
+Polls Upstox option-chain + NIFTY futures, builds a 1-minute PE−CE OI series, and evaluates long/short signals in pure Python (no look-ahead).
+
+## What it does
+
+| Piece | Detail |
+|-------|--------|
+| Data | Put/Call day OI change, 1m deltas, PCR, NIFTY future LTP + OI |
+| Bias | Rising PE−CE → bullish; falling → bearish |
+| Entry | Swing breakout + consecutive PE−CE bars + put/call quality window |
+| Risk | Swing SL (clamped), partial book at 1.5R → BE, trail, OI reversal exit |
+| Session | Entry 09:30–14:45 IST · force exit 15:18 · stop 15:30 |
+
+Does **not** place broker orders — signals and P&L are logged (paper-style accounting with `LOT_SIZE`).
+
+## Token
+
+```bash
+export UPSTOX_TOKEN="your_token_here"   # expires daily ~03:30 IST
+```
+
+Never commit a real token. Same secret name as the LuxAlgo multi-TF / commodity repos.
+
+## Run
+
+```bash
+pip install -r requirements.txt
+export UPSTOX_TOKEN=...
+python pece_oi_live.py
+```
+
+CSV for the day is written next to the script: `live_pe_ce_YYYY-MM-DD.csv` (resumes after restart).
+
+### Tunables (top of script)
+
+- `OPTION_EXPIRY` — `current_week` / `next_week` / `YYYY-MM-DD`
+- `FUTURE_EXPIRY` — `current_month` / `next_month`
+- `POLL_INTERVAL_SEC`, `LOT_SIZE`, consecutive-bar / swing lookbacks, SL clamps, max trades/day
+
+## GitHub Actions
+
+Workflow **PE-CE OI Live** (manual): paper-style run during market hours using secret `UPSTOX_TOKEN`. Optional `UPSTOX_PROXY_URL` for geo/IP.
+
+## Disclaimer
+
+Experimental software. Options and futures trading involve substantial risk of loss. Use at your own risk.

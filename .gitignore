@@ -1,0 +1,12 @@
+.env
+*.token
+*token*
+live_pe_ce_*.csv
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.idea/
+.vscode/
+.DS_Store
+*.log
