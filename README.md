@@ -44,6 +44,15 @@ CSV for the day is written next to the script: `live_pe_ce_YYYY-MM-DD.csv` (resu
 
 Workflow **PE-CE OI Live** (manual): paper-style run during market hours using secret `UPSTOX_TOKEN`. Optional `UPSTOX_PROXY_URL` for geo/IP. Start it around 09:25–09:30 IST: the run stops after 350 minutes, and the forced exit is at 15:18.
 
+## Commodity (MCX)
+
+`pece_oi_commodity.py` runs the same rules on CRUDEOIL (workflow **PE-CE OI Commodity**, or `python pece_oi_commodity.py`).
+
+- Entry 09:15-22:45 IST, force exit 23:15, stop 23:30.
+- Upstox has no MCX option chain, so OI is summed from per-strike quotes.
+- Stops are a % of price (0.15-0.45%, buffer 0.03%) and are **not backtested**.
+- A GitHub run lasts at most about 6 hours: a 09:00 start ends near 15:00, so start a second run for the evening.
+
 ## Disclaimer
 
 Experimental software. Options and futures trading involve substantial risk of loss. Use at your own risk.

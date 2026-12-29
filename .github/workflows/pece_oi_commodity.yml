@@ -1,0 +1,132 @@
+name: PE-CE OI Commodity
+
+on:
+  workflow_dispatch:
+    inputs:
+      commodity:
+        description: 'MCX symbol with options (CRUDEOIL, ...)'
+        type: string
+        required: true
+        default: 'CRUDEOIL'
+      option_expiry:
+        description: 'current, next, or YYYY-MM-DD'
+        type: string
+        required: true
+        default: 'current'
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pece-oi-commodity
+  cancel-in-progress: false
+
+jobs:
+  pece-oi-commodity:
+    name: Run PE-CE OI engine
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Market pre-check
+        id: precheck
+        env:
+          TZ: Asia/Kolkata
+        run: |
+          set +e
+          NOW_DOW=$(date +%u)
+          NOW_HM=$(date +%H:%M)
+          echo "IST: $(date '+%Y-%m-%d %H:%M:%S %Z')"
+          SHOULD_RUN=true
+          REASON=""
+          if [ "$NOW_DOW" -ge 6 ]; then
+            SHOULD_RUN=false
+            REASON="Weekend"
+          fi
+          if [ "$SHOULD_RUN" = "true" ]; then
+            if [[ "$NOW_HM" < "08:55" || "$NOW_HM" > "23:00" ]]; then
+              SHOULD_RUN=false
+              REASON="Outside 08:55-23:00 IST (now $NOW_HM)"
+            fi
+          fi
+          echo "should_run=$SHOULD_RUN" >> "$GITHUB_OUTPUT"
+          echo "reason=$REASON" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout
+        if: steps.precheck.outputs.should_run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Python 3.11
+        if: steps.precheck.outputs.should_run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Deps
+        if: steps.precheck.outputs.should_run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Validate UPSTOX_TOKEN
+        if: steps.precheck.outputs.should_run == 'true'
+        env:
+          UPSTOX_TOKEN: ${{ secrets.UPSTOX_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$UPSTOX_TOKEN" ]; then
+            echo "UPSTOX_TOKEN secret empty"; exit 1
+          fi
+          CODE=$(curl -sS -o /dev/null -w '%{http_code}' -m 15 \
+            -H "Accept: application/json" \
+            -H "Authorization: Bearer $UPSTOX_TOKEN" \
+            https://api.upstox.com/v2/user/profile || true)
+          case "$CODE" in
+            200) echo "Token OK" ;;
+            401) echo "Token invalid (401)"; exit 1 ;;
+            403) echo "Blocked (403 / IP)"; exit 1 ;;
+            *) echo "Inconclusive HTTP $CODE"; exit 1 ;;
+          esac
+
+      - name: Run engine
+        if: steps.precheck.outputs.should_run == 'true'
+        env:
+          UPSTOX_TOKEN: ${{ secrets.UPSTOX_TOKEN }}
+          UPSTOX_PROXY_URL: ${{ secrets.UPSTOX_PROXY_URL }}
+          HTTPS_PROXY: ${{ secrets.UPSTOX_PROXY_URL }}
+          HTTP_PROXY: ${{ secrets.UPSTOX_PROXY_URL }}
+          TZ: Asia/Kolkata
+          COMMODITY: ${{ inputs.commodity }}
+          OPTION_EXPIRY: ${{ inputs.option_expiry }}
+        run: |
+          set -o pipefail
+          # Stop before the 6h runner limit so the summary and logs are still saved.
+          timeout --signal=INT 350m python -u pece_oi_commodity.py 2>&1 | tee pece_commodity_console.log
+
+      - name: Commit logs
+        if: always() && steps.precheck.outputs.should_run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in pece_commodity_console.log live_pe_ce_*_*.csv; do
+            for p in $f; do [ -f "$p" ] && git add -f "$p"; done
+          done
+          if git diff --staged --quiet; then
+            echo "No log changes"
+          else
+            git commit -m "logs: pece commodity session $(date +'%Y-%m-%d') [run ${{ github.run_id }}]"
+            git pull --rebase && git push
+          fi
+
+      - name: Artifact
+        if: always() && steps.precheck.outputs.should_run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pece-commodity-logs-${{ github.run_id }}
+          path: |
+            pece_commodity_console.log
+            live_pe_ce_*_*.csv
+          if-no-files-found: ignore
+          retention-days: 7
