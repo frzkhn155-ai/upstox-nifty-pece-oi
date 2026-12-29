@@ -1,0 +1,817 @@
+==========================================
+UPSTOX LIVE PE-CE | 2026-12-29 IST
+Opt Exp : current_week -> 2026-12-29
+Future  : NIFTY FUT 29 DEC 26
+Key     : NSE_FO|58875
+CSV     : live_pe_ce_2026-12-29.csv
+==========================================
+
+[12:53 IST] Fut: 25212.5 | PCR: 0.59
+  Day PE-CE: -15.64Cr (1m: +0.0L)
+  1m Put: +0.0L | Call: +0.0L
+  [WARMUP] 1/9 bars collected
+
+[12:54 IST] Fut: 25214.1 | PCR: 0.59
+  Day PE-CE: -15.59Cr (1m: +4.8L)
+  1m Put: +8.2L | Call: +3.4L
+  [WARMUP] 2/9 bars collected
+
+[12:55 IST] Fut: 25216.9 | PCR: 0.59
+  Day PE-CE: -15.55Cr (1m: +4.1L)
+  1m Put: +3.9L | Call: -0.2L
+  [WARMUP] 3/9 bars collected
+
+[12:56 IST] Fut: 25213.3 | PCR: 0.59
+  Day PE-CE: -15.62Cr (1m: -7.3L)
+  1m Put: -1.4L | Call: +6.0L
+  [WARMUP] 4/9 bars collected
+
+[12:57 IST] Fut: 25215.0 | PCR: 0.59
+  Day PE-CE: -15.54Cr (1m: +8.3L)
+  1m Put: +8.7L | Call: +0.4L
+  [WARMUP] 5/9 bars collected
+
+[12:58 IST] Fut: 25216.2 | PCR: 0.59
+  Day PE-CE: -15.54Cr (1m: +0.4L)
+  1m Put: -1.9L | Call: -2.3L
+  [WARMUP] 6/9 bars collected
+
+[12:59 IST] Fut: 25217.0 | PCR: 0.59
+  Day PE-CE: -15.45Cr (1m: +8.1L)
+  1m Put: +2.8L | Call: -5.3L
+  [WARMUP] 7/9 bars collected
+
+[13:00 IST] Fut: 25210.0 | PCR: 0.59
+  Day PE-CE: -15.61Cr (1m: -15.3L)
+  1m Put: -11.3L | Call: +4.0L
+  [WARMUP] 8/9 bars collected
+
+[13:01 IST] Fut: 25210.1 | PCR: 0.59
+  Day PE-CE: -15.57Cr (1m: +3.7L)
+  1m Put: +3.6L | Call: -0.1L
+  [WAIT] Flat | Bias: BEAR
+
+[13:02 IST] Fut: 25200.0 | PCR: 0.59
+  Day PE-CE: -15.57Cr (1m: -0.1L)
+  1m Put: +2.3L | Call: +2.3L
+  [WAIT] Flat | Bias: BEAR
+
+[13:03 IST] Fut: 25196.4 | PCR: 0.58
+  Day PE-CE: -15.69Cr (1m: -12.2L)
+  1m Put: -41.8L | Call: -29.6L
+  [WAIT] Flat | Bias: BEAR
+
+[13:04 IST] Fut: 25180.0 | PCR: 0.58
+  Day PE-CE: -15.57Cr (1m: +12.6L)
+  1m Put: -3.5L | Call: -16.1L
+  [WAIT] Flat | Bias: BEAR
+
+[13:05 IST] Fut: 25181.6 | PCR: 0.57
+  Day PE-CE: -16.16Cr (1m: -58.8L)
+  1m Put: -52.4L | Call: +6.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:06 IST] Fut: 25202.4 | PCR: 0.57
+  Day PE-CE: -16.37Cr (1m: -21.4L)
+  1m Put: -2.0L | Call: +19.5L
+  [WAIT] Flat | Bias: BEAR
+
+[13:07 IST] Fut: 25195.0 | PCR: 0.57
+  Day PE-CE: -16.46Cr (1m: -9.4L)
+  1m Put: +4.0L | Call: +13.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:08 IST] Fut: 25190.1 | PCR: 0.57
+  Day PE-CE: -16.58Cr (1m: -11.6L)
+  1m Put: +0.2L | Call: +11.7L
+  [WAIT] Flat | Bias: BEAR
+
+[13:09 IST] Fut: 25210.6 | PCR: 0.56
+  Day PE-CE: -16.62Cr (1m: -4.3L)
+  1m Put: +0.6L | Call: +4.8L
+  [WAIT] Flat | Bias: BEAR
+
+[13:10 IST] Fut: 25215.2 | PCR: 0.56
+  Day PE-CE: -16.74Cr (1m: -11.4L)
+  1m Put: -6.0L | Call: +5.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:11 IST] Fut: 25206.0 | PCR: 0.57
+  Day PE-CE: -16.60Cr (1m: +13.3L)
+  1m Put: +13.5L | Call: +0.2L
+  [WAIT] Flat | Bias: BEAR
+
+[13:12 IST] Fut: 25205.1 | PCR: 0.57
+  Day PE-CE: -16.58Cr (1m: +2.4L)
+  1m Put: -8.1L | Call: -10.5L
+  [WAIT] Flat | Bias: BEAR
+
+[13:13 IST] Fut: 25200.5 | PCR: 0.57
+  Day PE-CE: -16.22Cr (1m: +35.4L)
+  1m Put: +17.9L | Call: -17.5L
+  [WAIT] Flat | Bias: BEAR
+
+[13:14 IST] Fut: 25199.9 | PCR: 0.58
+  Day PE-CE: -16.15Cr (1m: +7.9L)
+  1m Put: +21.8L | Call: +13.8L
+  [WAIT] Flat | Bias: BEAR
+
+[13:15 IST] Fut: 25193.8 | PCR: 0.57
+  Day PE-CE: -16.25Cr (1m: -10.8L)
+  1m Put: -7.6L | Call: +3.2L
+  [WAIT] Flat | Bias: BEAR
+
+[13:16 IST] Fut: 25204.0 | PCR: 0.57
+  Day PE-CE: -16.35Cr (1m: -10.0L)
+  1m Put: +3.3L | Call: +13.3L
+  [WAIT] Flat | Bias: BEAR
+
+[13:17 IST] Fut: 25199.7 | PCR: 0.57
+  Day PE-CE: -16.38Cr (1m: -2.9L)
+  1m Put: -2.3L | Call: +0.6L
+  [WAIT] Flat | Bias: BEAR
+
+[13:18 IST] Fut: 25196.2 | PCR: 0.57
+  Day PE-CE: -16.42Cr (1m: -4.1L)
+  1m Put: +0.6L | Call: +4.7L
+  [WAIT] Flat | Bias: BEAR
+
+[13:19 IST] Fut: 25189.0 | PCR: 0.57
+  Day PE-CE: -16.31Cr (1m: +11.3L)
+  1m Put: -1.9L | Call: -13.2L
+  [WAIT] Flat | Bias: BEAR
+
+[13:20 IST] Fut: 25189.9 | PCR: 0.57
+  Day PE-CE: -16.37Cr (1m: -5.5L)
+  1m Put: -8.4L | Call: -2.9L
+  [WAIT] Flat | Bias: BEAR
+
+[13:21 IST] Fut: 25189.0 | PCR: 0.57
+  Day PE-CE: -16.46Cr (1m: -9.2L)
+  1m Put: +2.6L | Call: +11.8L
+  [WAIT] Flat | Bias: BEAR
+
+[13:22 IST] Fut: 25206.6 | PCR: 0.57
+  Day PE-CE: -16.44Cr (1m: +1.7L)
+  1m Put: -0.2L | Call: -2.0L
+  [WAIT] Flat | Bias: BEAR
+
+[13:23 IST] Fut: 25203.6 | PCR: 0.57
+  Day PE-CE: -16.43Cr (1m: +1.5L)
+  1m Put: +4.5L | Call: +3.0L
+  [WAIT] Flat | Bias: BEAR
+
+[13:24 IST] Fut: 25203.9 | PCR: 0.57
+  Day PE-CE: -16.49Cr (1m: -6.1L)
+  1m Put: -2.5L | Call: +3.6L
+  [WAIT] Flat | Bias: BEAR
+
+[13:25 IST] Fut: 25200.0 | PCR: 0.57
+  Day PE-CE: -16.37Cr (1m: +11.8L)
+  1m Put: +7.9L | Call: -3.9L
+  [WAIT] Flat | Bias: BEAR
+
+[13:26 IST] Fut: 25202.0 | PCR: 0.57
+  Day PE-CE: -16.31Cr (1m: +5.7L)
+  1m Put: +6.1L | Call: +0.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:27 IST] Fut: 25204.2 | PCR: 0.57
+  Day PE-CE: -16.30Cr (1m: +1.3L)
+  1m Put: +1.7L | Call: +0.3L
+  [WAIT] Flat | Bias: BEAR
+
+[13:28 IST] Fut: 25209.0 | PCR: 0.57
+  Day PE-CE: -16.32Cr (1m: -2.0L)
+  1m Put: +0.3L | Call: +2.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:29 IST] Fut: 25204.5 | PCR: 0.57
+  Day PE-CE: -16.23Cr (1m: +9.4L)
+  1m Put: -4.0L | Call: -13.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:30 IST] Fut: 25201.0 | PCR: 0.58
+  Day PE-CE: -16.14Cr (1m: +8.5L)
+  1m Put: +6.3L | Call: -2.3L
+  [WAIT] Flat | Bias: BEAR
+
+[13:31 IST] Fut: 25197.4 | PCR: 0.58
+  Day PE-CE: -16.07Cr (1m: +6.5L)
+  1m Put: +12.8L | Call: +6.3L
+  [WAIT] Flat | Bias: BEAR
+
+[13:32 IST] Fut: 25197.6 | PCR: 0.58
+  Day PE-CE: -16.08Cr (1m: -0.3L)
+  1m Put: +2.8L | Call: +3.1L
+  [WAIT] Flat | Bias: BEAR
+
+[13:33 IST] Fut: 25199.6 | PCR: 0.58
+  Day PE-CE: -16.05Cr (1m: +3.0L)
+  1m Put: +5.6L | Call: +2.6L
+  [WAIT] Flat | Bias: BEAR
+
+[13:34 IST] Fut: 25204.7 | PCR: 0.58
+  Day PE-CE: -15.94Cr (1m: +10.3L)
+  1m Put: +14.1L | Call: +3.9L
+  [WAIT] Flat | Bias: BEAR
+
+[13:35 IST] Fut: 25203.1 | PCR: 0.58
+  Day PE-CE: -16.06Cr (1m: -11.3L)
+  1m Put: -6.0L | Call: +5.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:36 IST] Fut: 25204.3 | PCR: 0.57
+  Day PE-CE: -16.40Cr (1m: -34.4L)
+  1m Put: -19.6L | Call: +14.8L
+  [WAIT] Flat | Bias: BEAR
+
+[13:37 IST] Fut: 25189.0 | PCR: 0.58
+  Day PE-CE: -16.17Cr (1m: +23.0L)
+  1m Put: -9.6L | Call: -32.6L
+  [WAIT] Flat | Bias: BEAR
+
+[13:38 IST] Fut: 25186.1 | PCR: 0.58
+  Day PE-CE: -15.98Cr (1m: +19.4L)
+  1m Put: -0.1L | Call: -19.6L
+  [WAIT] Flat | Bias: BEAR
+
+[13:39 IST] Fut: 25188.5 | PCR: 0.58
+  Day PE-CE: -15.99Cr (1m: -1.1L)
+  1m Put: +0.9L | Call: +2.0L
+  [WAIT] Flat | Bias: BEAR
+
+[13:40 IST] Fut: 25192.9 | PCR: 0.58
+  Day PE-CE: -15.80Cr (1m: +19.3L)
+  1m Put: +12.3L | Call: -6.9L
+  [WAIT] Flat | Bias: BEAR
+
+[13:41 IST] Fut: 25192.9 | PCR: 0.59
+  Day PE-CE: -15.51Cr (1m: +28.9L)
+  1m Put: +17.9L | Call: -11.0L
+  [WAIT] Flat | Bias: BEAR
+
+[13:42 IST] Fut: 25188.8 | PCR: 0.59
+  Day PE-CE: -15.36Cr (1m: +14.8L)
+  1m Put: +3.7L | Call: -11.2L
+  [WAIT] Flat | Bias: BEAR
+
+[13:43 IST] Fut: 25194.8 | PCR: 0.59
+  Day PE-CE: -15.31Cr (1m: +5.0L)
+  1m Put: +0.1L | Call: -4.9L
+  [WAIT] Flat | Bias: BEAR
+
+[13:44 IST] Fut: 25188.0 | PCR: 0.59
+  Day PE-CE: -15.32Cr (1m: -1.1L)
+  1m Put: +2.9L | Call: +3.9L
+  [WAIT] Flat | Bias: BEAR
+
+[13:45 IST] Fut: 25193.2 | PCR: 0.59
+  Day PE-CE: -15.24Cr (1m: +7.7L)
+  1m Put: +0.3L | Call: -7.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:46 IST] Fut: 25190.2 | PCR: 0.60
+  Day PE-CE: -14.91Cr (1m: +33.8L)
+  1m Put: +24.6L | Call: -9.2L
+  [WAIT] Flat | Bias: BEAR
+
+[13:47 IST] Fut: 25200.0 | PCR: 0.60
+  Day PE-CE: -14.76Cr (1m: +14.1L)
+  1m Put: +7.7L | Call: -6.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:48 IST] Fut: 25217.9 | PCR: 0.60
+  Day PE-CE: -14.99Cr (1m: -23.0L)
+  1m Put: -22.5L | Call: +0.5L
+  [WAIT] Flat | Bias: BEAR
+
+[13:49 IST] Fut: 25214.4 | PCR: 0.59
+  Day PE-CE: -14.95Cr (1m: +4.4L)
+  1m Put: -32.0L | Call: -36.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:50 IST] Fut: 25208.4 | PCR: 0.59
+  Day PE-CE: -15.02Cr (1m: -6.6L)
+  1m Put: +12.9L | Call: +19.5L
+  [WAIT] Flat | Bias: BEAR
+
+[13:51 IST] Fut: 25209.8 | PCR: 0.59
+  Day PE-CE: -15.02Cr (1m: +0.2L)
+  1m Put: -0.1L | Call: -0.3L
+  [WAIT] Flat | Bias: BEAR
+
+[13:52 IST] Fut: 25212.2 | PCR: 0.60
+  Day PE-CE: -14.89Cr (1m: +12.4L)
+  1m Put: +24.5L | Call: +12.2L
+  [WAIT] Flat | Bias: BEAR
+
+[13:53 IST] Fut: 25208.0 | PCR: 0.60
+  Day PE-CE: -14.99Cr (1m: -10.0L)
+  1m Put: +0.9L | Call: +10.8L
+  [WAIT] Flat | Bias: BEAR
+
+[13:54 IST] Fut: 25238.3 | PCR: 0.61
+  Day PE-CE: -14.23Cr (1m: +75.8L)
+  1m Put: -29.8L | Call: -105.5L
+  [WAIT] Flat | Bias: BEAR
+
+[13:55 IST] Fut: 25220.1 | PCR: 0.61
+  Day PE-CE: -14.22Cr (1m: +1.4L)
+  1m Put: +9.9L | Call: +8.6L
+  [WAIT] Flat | Bias: BEAR
+
+[13:56 IST] Fut: 25237.9 | PCR: 0.61
+  Day PE-CE: -14.22Cr (1m: -0.1L)
+  1m Put: -0.2L | Call: -0.1L
+  [WAIT] Flat | Bias: BEAR
+
+[13:57 IST] Fut: 25231.0 | PCR: 0.61
+  Day PE-CE: -14.09Cr (1m: +13.1L)
+  1m Put: +17.3L | Call: +4.2L
+  [WAIT] Flat | Bias: BEAR
+
+[13:58 IST] Fut: 25245.0 | PCR: 0.62
+  Day PE-CE: -13.82Cr (1m: +27.1L)
+  1m Put: +4.8L | Call: -22.4L
+  [WAIT] Flat | Bias: BEAR
+
+[13:59 IST] Fut: 25242.2 | PCR: 0.63
+  Day PE-CE: -13.26Cr (1m: +56.0L)
+  1m Put: +14.8L | Call: -41.1L
+  [WAIT] Flat | Bias: BEAR
+
+[14:00 IST] Fut: 25233.6 | PCR: 0.62
+  Day PE-CE: -13.39Cr (1m: -12.7L)
+  1m Put: -4.0L | Call: +8.7L
+  [WAIT] Flat | Bias: BEAR
+
+[14:01 IST] Fut: 25239.7 | PCR: 0.63
+  Day PE-CE: -13.33Cr (1m: +6.0L)
+  1m Put: +10.1L | Call: +4.1L
+  [WAIT] Flat | Bias: BEAR
+
+[14:02 IST] Fut: 25254.4 | PCR: 0.63
+  Day PE-CE: -13.33Cr (1m: -0.0L)
+  1m Put: +0.1L | Call: +0.1L
+  [WAIT] Flat | Bias: BEAR
+
+[14:03 IST] Fut: 25250.0 | PCR: 0.63
+  Day PE-CE: -12.84Cr (1m: +49.1L)
+  1m Put: +13.6L | Call: -35.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:04 IST] Fut: 25232.0 | PCR: 0.64
+  Day PE-CE: -12.74Cr (1m: +9.2L)
+  1m Put: +8.2L | Call: -1.0L
+  [WAIT] Flat | Bias: BEAR
+
+[14:05 IST] Fut: 25242.4 | PCR: 0.64
+  Day PE-CE: -12.53Cr (1m: +21.6L)
+  1m Put: -3.4L | Call: -25.1L
+  [WAIT] Flat | Bias: BEAR
+
+[14:06 IST] Fut: 25237.8 | PCR: 0.65
+  Day PE-CE: -12.22Cr (1m: +30.8L)
+  1m Put: +22.5L | Call: -8.3L
+  [WAIT] Flat | Bias: BEAR
+
+[14:07 IST] Fut: 25241.0 | PCR: 0.65
+  Day PE-CE: -12.23Cr (1m: -0.6L)
+  1m Put: -2.1L | Call: -1.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:08 IST] Fut: 25245.5 | PCR: 0.65
+  Day PE-CE: -12.22Cr (1m: +1.1L)
+  1m Put: +11.5L | Call: +10.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:09 IST] Fut: 25246.0 | PCR: 0.65
+  Day PE-CE: -12.17Cr (1m: +4.7L)
+  1m Put: +3.7L | Call: -1.0L
+  [WAIT] Flat | Bias: BEAR
+
+[14:10 IST] Fut: 25224.0 | PCR: 0.65
+  Day PE-CE: -12.13Cr (1m: +3.4L)
+  1m Put: +9.8L | Call: +6.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:11 IST] Fut: 25220.0 | PCR: 0.65
+  Day PE-CE: -11.65Cr (1m: +48.6L)
+  1m Put: -45.8L | Call: -94.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:12 IST] Fut: 25230.0 | PCR: 0.66
+  Day PE-CE: -11.50Cr (1m: +14.3L)
+  1m Put: +12.3L | Call: -2.0L
+  [WAIT] Flat | Bias: BEAR
+
+[14:13 IST] Fut: 25235.0 | PCR: 0.66
+  Day PE-CE: -11.54Cr (1m: -3.5L)
+  1m Put: -1.9L | Call: +1.6L
+  [WAIT] Flat | Bias: BEAR
+
+[14:14 IST] Fut: 25223.5 | PCR: 0.66
+  Day PE-CE: -11.47Cr (1m: +6.7L)
+  1m Put: +1.3L | Call: -5.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:15 IST] Fut: 25210.0 | PCR: 0.66
+  Day PE-CE: -11.16Cr (1m: +30.9L)
+  1m Put: +4.7L | Call: -26.2L
+  [WAIT] Flat | Bias: BEAR
+
+[14:16 IST] Fut: 25194.3 | PCR: 0.66
+  Day PE-CE: -11.34Cr (1m: -17.9L)
+  1m Put: -28.2L | Call: -10.3L
+  [WAIT] Flat | Bias: BEAR
+
+[14:17 IST] Fut: 25190.0 | PCR: 0.66
+  Day PE-CE: -11.32Cr (1m: +2.7L)
+  1m Put: +4.7L | Call: +2.0L
+  [WAIT] Flat | Bias: BEAR
+
+[14:18 IST] Fut: 25189.1 | PCR: 0.64
+  Day PE-CE: -12.09Cr (1m: -77.7L)
+  1m Put: -59.7L | Call: +17.9L
+  [WAIT] Flat | Bias: BEAR
+
+[14:19 IST] Fut: 25180.9 | PCR: 0.63
+  Day PE-CE: -12.72Cr (1m: -63.1L)
+  1m Put: -12.7L | Call: +50.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:20 IST] Fut: 25174.9 | PCR: 0.63
+  Day PE-CE: -12.92Cr (1m: -19.7L)
+  1m Put: -3.2L | Call: +16.5L
+  >> NEW ENTRY SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -0.0 pts | Partial Done: False
+
+[14:21 IST] Fut: 25180.0 | PCR: 0.63
+  Day PE-CE: -12.87Cr (1m: +5.3L)
+  1m Put: -7.4L | Call: -12.7L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -5.1 pts | Partial Done: False
+
+[14:22 IST] Fut: 25173.0 | PCR: 0.62
+  Day PE-CE: -13.27Cr (1m: -39.9L)
+  1m Put: -24.9L | Call: +15.0L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: +1.9 pts | Partial Done: False
+
+[14:23 IST] Fut: 25175.0 | PCR: 0.61
+  Day PE-CE: -13.34Cr (1m: -7.1L)
+  1m Put: -18.3L | Call: -11.2L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -0.1 pts | Partial Done: False
+
+[14:24 IST] Fut: 25165.3 | PCR: 0.62
+  Day PE-CE: -13.17Cr (1m: +17.2L)
+  1m Put: +14.3L | Call: -3.0L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: +9.6 pts | Partial Done: False
+
+[14:25 IST] Fut: 25174.0 | PCR: 0.62
+  Day PE-CE: -13.22Cr (1m: -4.9L)
+  1m Put: +12.8L | Call: +17.7L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: +0.9 pts | Partial Done: False
+
+[14:26 IST] Fut: 25180.0 | PCR: 0.62
+  Day PE-CE: -13.05Cr (1m: +16.4L)
+  1m Put: +15.8L | Call: -0.6L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -5.1 pts | Partial Done: False
+
+[14:27 IST] Fut: 25180.0 | PCR: 0.62
+  Day PE-CE: -13.27Cr (1m: -21.8L)
+  1m Put: -14.9L | Call: +7.0L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -5.1 pts | Partial Done: False
+
+[14:28 IST] Fut: 25180.0 | PCR: 0.62
+  Day PE-CE: -13.18Cr (1m: +9.1L)
+  1m Put: +9.0L | Call: -0.1L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -5.1 pts | Partial Done: False
+
+[14:29 IST] Fut: 25180.0 | PCR: 0.62
+  Day PE-CE: -13.27Cr (1m: -9.4L)
+  1m Put: -28.2L | Call: -18.8L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -5.1 pts | Partial Done: False
+
+[14:30 IST] Fut: 25178.0 | PCR: 0.62
+  Day PE-CE: -12.96Cr (1m: +31.5L)
+  1m Put: +24.8L | Call: -6.7L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -3.1 pts | Partial Done: False
+
+[14:31 IST] Fut: 25180.1 | PCR: 0.63
+  Day PE-CE: -12.83Cr (1m: +13.1L)
+  1m Put: +11.7L | Call: -1.4L
+  >> HOLDING SHORT @ 25174.9 | SL: 25219.9 | T1: 25107.4
+  >> Unrl: -5.2 pts | Partial Done: False
+
+[14:32 IST] Fut: 25180.6 | PCR: 0.63
+  Day PE-CE: -12.67Cr (1m: +15.8L)
+  1m Put: -8.8L | Call: -24.6L
+  >> EXIT SHORT (OI_REV) @ 25180.6 | -5.7 pts (INR -370)
+  [WAIT] Flat | Bias: BEAR
+
+[14:33 IST] Fut: 25178.8 | PCR: 0.63
+  Day PE-CE: -12.60Cr (1m: +7.3L)
+  1m Put: -4.3L | Call: -11.6L
+  [WAIT] Flat | Bias: BEAR
+
+[14:34 IST] Fut: 25177.1 | PCR: 0.63
+  Day PE-CE: -12.44Cr (1m: +15.5L)
+  1m Put: +9.2L | Call: -6.2L
+  [WAIT] Flat | Bias: BEAR
+
+[14:35 IST] Fut: 25161.0 | PCR: 0.63
+  Day PE-CE: -12.37Cr (1m: +7.7L)
+  1m Put: +8.7L | Call: +1.0L
+  [WAIT] Flat | Bias: BEAR
+
+[14:36 IST] Fut: 25170.0 | PCR: 0.63
+  Day PE-CE: -12.32Cr (1m: +4.8L)
+  1m Put: -16.2L | Call: -21.0L
+  [WAIT] Flat | Bias: BEAR
+
+[14:37 IST] Fut: 25171.7 | PCR: 0.63
+  Day PE-CE: -12.25Cr (1m: +6.4L)
+  1m Put: -8.7L | Call: -15.1L
+  [WAIT] Flat | Bias: BEAR
+
+[14:38 IST] Fut: 25171.5 | PCR: 0.63
+  Day PE-CE: -12.36Cr (1m: -11.1L)
+  1m Put: -1.4L | Call: +9.7L
+  [WAIT] Flat | Bias: BEAR
+
+[14:39 IST] Fut: 25173.0 | PCR: 0.63
+  Day PE-CE: -12.29Cr (1m: +7.8L)
+  1m Put: +8.2L | Call: +0.5L
+  [WAIT] Flat | Bias: BEAR
+
+[14:40 IST] Fut: 25180.0 | PCR: 0.64
+  Day PE-CE: -12.06Cr (1m: +22.6L)
+  1m Put: +3.9L | Call: -18.7L
+  [WAIT] Flat | Bias: BEAR
+
+[14:41 IST] Fut: 25179.5 | PCR: 0.65
+  Day PE-CE: -11.75Cr (1m: +31.5L)
+  1m Put: +11.2L | Call: -20.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:42 IST] Fut: 25182.9 | PCR: 0.65
+  Day PE-CE: -11.75Cr (1m: -0.0L)
+  1m Put: -0.0L | Call: +0.0L
+  [WAIT] Flat | Bias: BEAR
+
+[14:43 IST] Fut: 25177.5 | PCR: 0.64
+  Day PE-CE: -11.92Cr (1m: -17.4L)
+  1m Put: -16.8L | Call: +0.6L
+  [WAIT] Flat | Bias: BEAR
+
+[14:44 IST] Fut: 25176.0 | PCR: 0.64
+  Day PE-CE: -11.81Cr (1m: +10.9L)
+  1m Put: -4.8L | Call: -15.6L
+  [WAIT] Flat | Bias: BEAR
+
+[14:45 IST] Fut: 25176.0 | PCR: 0.65
+  Day PE-CE: -11.56Cr (1m: +25.3L)
+  1m Put: +8.1L | Call: -17.2L
+  [WAIT] Flat | Bias: BEAR
+
+[14:46 IST] Fut: 25169.0 | PCR: 0.65
+  Day PE-CE: -11.14Cr (1m: +42.1L)
+  1m Put: +3.3L | Call: -38.8L
+  [WAIT] Flat | Bias: BEAR
+
+[14:47 IST] Fut: 25170.0 | PCR: 0.66
+  Day PE-CE: -10.75Cr (1m: +39.1L)
+  1m Put: +2.5L | Call: -36.6L
+  [WAIT] Flat | Bias: BEAR
+
+[14:48 IST] Fut: 25169.9 | PCR: 0.66
+  Day PE-CE: -10.77Cr (1m: -2.3L)
+  1m Put: -8.9L | Call: -6.6L
+  [WAIT] Flat | Bias: BEAR
+
+[14:49 IST] Fut: 25168.0 | PCR: 0.66
+  Day PE-CE: -10.76Cr (1m: +1.2L)
+  1m Put: -0.3L | Call: -1.5L
+  [WAIT] Flat | Bias: BEAR
+
+[14:50 IST] Fut: 25173.0 | PCR: 0.66
+  Day PE-CE: -10.61Cr (1m: +14.8L)
+  1m Put: -7.7L | Call: -22.5L
+  [WAIT] Flat | Bias: BEAR
+
+[14:51 IST] Fut: 25174.6 | PCR: 0.67
+  Day PE-CE: -10.35Cr (1m: +25.8L)
+  1m Put: +7.0L | Call: -18.7L
+  [WAIT] Flat | Bias: BEAR
+
+[14:52 IST] Fut: 25170.8 | PCR: 0.67
+  Day PE-CE: -10.09Cr (1m: +26.2L)
+  1m Put: +2.8L | Call: -23.4L
+  [WAIT] Flat | Bias: BEAR
+
+[14:53 IST] Fut: 25173.0 | PCR: 0.67
+  Day PE-CE: -10.12Cr (1m: -2.5L)
+  1m Put: -1.2L | Call: +1.3L
+  [WAIT] Flat | Bias: BEAR
+
+[14:54 IST] Fut: 25180.4 | PCR: 0.67
+  Day PE-CE: -10.06Cr (1m: +5.6L)
+  1m Put: +6.2L | Call: +0.6L
+  [WAIT] Flat | Bias: BEAR
+
+[14:55 IST] Fut: 25185.0 | PCR: 0.68
+  Day PE-CE: -10.01Cr (1m: +5.0L)
+  1m Put: -7.8L | Call: -12.8L
+  [WAIT] Flat | Bias: BEAR
+
+[14:56 IST] Fut: 25188.7 | PCR: 0.68
+  Day PE-CE: -9.57Cr (1m: +43.8L)
+  1m Put: +0.3L | Call: -43.5L
+  [WAIT] Flat | Bias: BEAR
+
+[14:57 IST] Fut: 25178.7 | PCR: 0.68
+  Day PE-CE: -9.45Cr (1m: +12.4L)
+  1m Put: -14.9L | Call: -27.3L
+  [WAIT] Flat | Bias: BEAR
+
+[14:58 IST] Fut: 25162.5 | PCR: 0.67
+  Day PE-CE: -9.74Cr (1m: -29.7L)
+  1m Put: -60.3L | Call: -30.6L
+  [WAIT] Flat | Bias: BEAR
+
+[14:59 IST] Fut: 25162.4 | PCR: 0.66
+  Day PE-CE: -10.13Cr (1m: -38.5L)
+  1m Put: -58.7L | Call: -20.2L
+  [WAIT] Flat | Bias: BEAR
+
+[15:00 IST] Fut: 25160.0 | PCR: 0.66
+  Day PE-CE: -10.19Cr (1m: -5.6L)
+  1m Put: -8.6L | Call: -3.0L
+  [WAIT] Flat | Bias: BEAR
+
+[15:01 IST] Fut: 25157.0 | PCR: 0.66
+  Day PE-CE: -10.11Cr (1m: +7.7L)
+  1m Put: +9.0L | Call: +1.3L
+  [WAIT] Flat | Bias: BEAR
+
+[15:02 IST] Fut: 25151.3 | PCR: 0.65
+  Day PE-CE: -10.28Cr (1m: -17.6L)
+  1m Put: -28.1L | Call: -10.5L
+  [WAIT] Flat | Bias: BEAR
+
+[15:03 IST] Fut: 25152.1 | PCR: 0.65
+  Day PE-CE: -10.57Cr (1m: -28.8L)
+  1m Put: -12.9L | Call: +16.0L
+  [WAIT] Flat | Bias: BEAR
+
+[15:04 IST] Fut: 25156.5 | PCR: 0.65
+  Day PE-CE: -10.42Cr (1m: +15.4L)
+  1m Put: +14.7L | Call: -0.7L
+  [WAIT] Flat | Bias: BEAR
+
+[15:05 IST] Fut: 25169.9 | PCR: 0.65
+  Day PE-CE: -10.42Cr (1m: -0.0L)
+  1m Put: -11.6L | Call: -11.6L
+  [WAIT] Flat | Bias: BEAR
+
+[15:06 IST] Fut: 25155.4 | PCR: 0.66
+  Day PE-CE: -10.04Cr (1m: +38.3L)
+  1m Put: -8.3L | Call: -46.6L
+  [WAIT] Flat | Bias: BEAR
+
+[15:07 IST] Fut: 25171.7 | PCR: 0.66
+  Day PE-CE: -9.81Cr (1m: +22.7L)
+  1m Put: -8.7L | Call: -31.3L
+  [WAIT] Flat | Bias: BEAR
+
+[15:08 IST] Fut: 25170.1 | PCR: 0.67
+  Day PE-CE: -9.14Cr (1m: +66.7L)
+  1m Put: -2.2L | Call: -68.9L
+  [WAIT] Flat | Bias: BEAR
+
+[15:09 IST] Fut: 25175.0 | PCR: 0.68
+  Day PE-CE: -8.71Cr (1m: +43.2L)
+  1m Put: -13.9L | Call: -57.1L
+  [WAIT] Flat | Bias: BEAR
+
+[15:10 IST] Fut: 25176.0 | PCR: 0.69
+  Day PE-CE: -8.45Cr (1m: +26.0L)
+  1m Put: +5.3L | Call: -20.7L
+  [WAIT] Flat | Bias: BEAR
+
+[15:11 IST] Fut: 25170.9 | PCR: 0.68
+  Day PE-CE: -8.66Cr (1m: -21.2L)
+  1m Put: -33.4L | Call: -12.3L
+  [WAIT] Flat | Bias: BEAR
+
+[15:12 IST] Fut: 25171.0 | PCR: 0.67
+  Day PE-CE: -8.84Cr (1m: -17.7L)
+  1m Put: -29.0L | Call: -11.3L
+  [WAIT] Flat | Bias: BEAR
+
+[15:13 IST] Fut: 25173.0 | PCR: 0.67
+  Day PE-CE: -8.82Cr (1m: +1.5L)
+  1m Put: -13.7L | Call: -15.3L
+  [WAIT] Flat | Bias: BEAR
+
+[15:14 IST] Fut: 25170.0 | PCR: 0.66
+  Day PE-CE: -9.09Cr (1m: -27.0L)
+  1m Put: -34.1L | Call: -7.1L
+  [WAIT] Flat | Bias: BEAR
+
+[15:15 IST] Fut: 25170.1 | PCR: 0.67
+  Day PE-CE: -8.79Cr (1m: +30.0L)
+  1m Put: -14.4L | Call: -44.4L
+  [WAIT] Flat | Bias: BEAR
+
+[15:16 IST] Fut: 25167.6 | PCR: 0.67
+  Day PE-CE: -8.50Cr (1m: +29.1L)
+  1m Put: -7.6L | Call: -36.7L
+  [WAIT] Flat | Bias: BEAR
+
+[15:17 IST] Fut: 25167.4 | PCR: 0.67
+  Day PE-CE: -8.51Cr (1m: -1.0L)
+  1m Put: -23.4L | Call: -22.4L
+  [WAIT] Flat | Bias: BEAR
+
+[15:18 IST] Fut: 25169.7 | PCR: 0.68
+  Day PE-CE: -8.10Cr (1m: +41.3L)
+  1m Put: -10.7L | Call: -52.0L
+  [WAIT] Flat | Bias: BEAR
+
+[15:19 IST] Fut: 25171.0 | PCR: 0.68
+  Day PE-CE: -8.05Cr (1m: +4.5L)
+  1m Put: -28.2L | Call: -32.7L
+  [WAIT] Flat | Bias: BEAR
+
+[15:20 IST] Fut: 25174.5 | PCR: 0.68
+  Day PE-CE: -7.87Cr (1m: +18.5L)
+  1m Put: -22.4L | Call: -41.0L
+  [WAIT] Flat | Bias: BEAR
+
+[15:21 IST] Fut: 25179.9 | PCR: 0.68
+  Day PE-CE: -7.64Cr (1m: +22.7L)
+  1m Put: -29.4L | Call: -52.1L
+  [WAIT] Flat | Bias: BEAR
+
+[15:22 IST] Fut: 25176.1 | PCR: 0.68
+  Day PE-CE: -7.58Cr (1m: +6.2L)
+  1m Put: -46.1L | Call: -52.3L
+  [WAIT] Flat | Bias: BEAR
+
+[15:23 IST] Fut: 25176.8 | PCR: 0.67
+  Day PE-CE: -7.72Cr (1m: -14.2L)
+  1m Put: -28.6L | Call: -14.4L
+  [WAIT] Flat | Bias: BEAR
+
+[15:24 IST] Fut: 25177.1 | PCR: 0.66
+  Day PE-CE: -7.80Cr (1m: -7.8L)
+  1m Put: -24.3L | Call: -16.5L
+  [WAIT] Flat | Bias: BEAR
+
+[15:25 IST] Fut: 25177.8 | PCR: 0.66
+  Day PE-CE: -7.77Cr (1m: +2.7L)
+  1m Put: -18.3L | Call: -21.0L
+  [WAIT] Flat | Bias: BEAR
+
+[15:26 IST] Fut: 25177.1 | PCR: 0.66
+  Day PE-CE: -7.69Cr (1m: +8.5L)
+  1m Put: -29.2L | Call: -37.7L
+  [WAIT] Flat | Bias: BEAR
+
+[15:27 IST] Fut: 25177.3 | PCR: 0.66
+  Day PE-CE: -7.49Cr (1m: +20.1L)
+  1m Put: -43.8L | Call: -63.9L
+  [WAIT] Flat | Bias: BEAR
+
+[15:28 IST] Fut: 25176.9 | PCR: 0.66
+  Day PE-CE: -7.25Cr (1m: +23.4L)
+  1m Put: -33.0L | Call: -56.3L
+  [WAIT] Flat | Bias: BEAR
+
+[15:29 IST] Fut: 25177.0 | PCR: 0.66
+  Day PE-CE: -7.07Cr (1m: +18.5L)
+  1m Put: -33.8L | Call: -52.3L
+  [WAIT] Flat | Bias: BEAR
+
+[15:30 IST] Fut: 25176.6 | PCR: 0.67
+  Day PE-CE: -6.74Cr (1m: +32.4L)
+  1m Put: -20.2L | Call: -52.6L
+  [WAIT] Flat | Bias: BEAR
+[15:31] Past 15:30 IST. Done.
+
+==========================================
+Saved 158 rows -> /home/runner/work/upstox-nifty-pece-oi/upstox-nifty-pece-oi/live_pe_ce_2026-12-29.csv
+  SHORT 14:20->14:32 (OI_REV): -5.7 pts
+Total Gross: -5.7 pts (INR -370)
+==========================================
