@@ -562,7 +562,13 @@ def main():
         future_sym = future_key
     else:
         try:
-            future_key, future_sym = client.find_nifty_future(FUTURE_EXPIRY)
+            try:
+                future_key, future_sym = client.find_nifty_future(FUTURE_EXPIRY)
+            except RuntimeError:
+                # After monthly expiry, "current_month" has no future left.
+                if FUTURE_EXPIRY != "current_month":
+                    raise
+                future_key, future_sym = client.find_nifty_future("next_month")
         except Exception as e:
             print(f"ERROR: Could not resolve NIFTY future: {e}")
             return
