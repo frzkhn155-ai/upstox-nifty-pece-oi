@@ -1,4 +1,5 @@
 name: PE-CE OI Commodity
+run-name: PE-CE ${{ inputs.commodity }}
 
 on:
   workflow_dispatch:
@@ -21,7 +22,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: pece-oi-commodity
+  group: pece-oi-commodity-${{ inputs.commodity }}
   cancel-in-progress: false
 
 jobs:
@@ -102,31 +103,39 @@ jobs:
           OPTION_EXPIRY: ${{ inputs.option_expiry }}
         run: |
           set -o pipefail
+          LOG="pece_${COMMODITY,,}_console.log"
           # Stop before the 6h runner limit so the summary and logs are still saved.
-          timeout --signal=INT 350m python -u pece_oi_commodity.py 2>&1 | tee pece_commodity_console.log
+          timeout --signal=INT 350m python -u pece_oi_commodity.py 2>&1 | tee "$LOG"
 
       - name: Commit logs
         if: always() && steps.precheck.outputs.should_run == 'true'
+        env:
+          COMMODITY: ${{ inputs.commodity }}
         run: |
+          C="${COMMODITY,,}"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in pece_commodity_console.log live_pe_ce_*_*.csv; do
+          for f in "pece_${C}_console.log" "live_pe_ce_${C}_*.csv"; do
             for p in $f; do [ -f "$p" ] && git add -f "$p"; done
           done
           if git diff --staged --quiet; then
             echo "No log changes"
           else
-            git commit -m "logs: pece commodity session $(date +'%Y-%m-%d') [run ${{ github.run_id }}]"
-            git pull --rebase && git push
+            git commit -m "logs: pece ${C} session $(date +'%Y-%m-%d') [run ${{ github.run_id }}]"
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase && git push && break
+              [ "$i" = 6 ] && exit 1
+              sleep $((RANDOM % 20 + 5))
+            done
           fi
 
       - name: Artifact
         if: always() && steps.precheck.outputs.should_run == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: pece-commodity-logs-${{ github.run_id }}
+          name: pece-${{ inputs.commodity }}-logs-${{ github.run_id }}
           path: |
-            pece_commodity_console.log
+            pece_*_console.log
             live_pe_ce_*_*.csv
           if-no-files-found: ignore
           retention-days: 7

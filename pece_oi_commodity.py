@@ -26,6 +26,9 @@ core.FORCE_EXIT, core.REGULAR_CLOSE = "23:15", "23:30"
 SL_BUFFER_PCT, MIN_SL_PCT, MAX_SL_PCT = 0.03, 0.15, 0.45
 MIN_PECE_FRAC = 0.0002   # ignore 1-min PE-CE moves below this share of total option OI
 
+# Rupees per 1.0 price move for one main-contract lot.
+MULTIPLIER = {"CRUDEOIL": 100, "NATURALGAS": 1250, "GOLD": 100, "SILVER": 30, "COPPER": 2500}
+
 
 def expiry_date(item):
     return datetime.fromtimestamp(item["expiry"] / 1000, core.IST).strftime("%Y-%m-%d")
@@ -119,9 +122,7 @@ def main():
         print(f"ERROR: Could not load {COMMODITY} contracts: {e}")
         raise SystemExit(1)
 
-    core.LOT_SIZE = int(float(fut.get("lot_size") or 1))
-    if COMMODITY == "CRUDEOIL":
-        core.LOT_SIZE = 100   # barrels per lot; the P&L multiplier
+    core.LOT_SIZE = MULTIPLIER.get(COMMODITY) or int(float(fut.get("lot_size") or 1))
     path = os.path.join(core.get_script_dir(), f"live_pe_ce_{COMMODITY.lower()}_{today}.csv")
     rows = core.load_csv_rows(path)
     print("=" * 42)
