@@ -1,0 +1,1197 @@
+==========================================
+UPSTOX MCX PE-CE | COPPER | 2026-12-30 IST
+Opt Exp : 2027-01-21 (126 contracts)
+Future  : COPPER FUT 29 JAN 27 | lot 2500
+CSV     : live_pe_ce_copper_2026-12-30.csv | resumed 0 rows
+==========================================
+
+[20:29 IST] Fut: 1154.8 | PCR: 0.80
+  Day Put: +476 | Call: +540
+  Day PE-CE: -64 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WARMUP] 1/9 bars collected
+
+[20:30 IST] Fut: 1154.8 | PCR: 0.80
+  Day Put: +476 | Call: +540
+  Day PE-CE: -64 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WARMUP] 2/9 bars collected
+
+[20:31 IST] Fut: 1154.9 | PCR: 0.80
+  Day Put: +476 | Call: +541
+  Day PE-CE: -65 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WARMUP] 3/9 bars collected
+
+[20:32 IST] Fut: 1154.7 | PCR: 0.80
+  Day Put: +475 | Call: +542
+  Day PE-CE: -67 (1m: -2)
+  1m Put: -1 | Call: +1
+  [WARMUP] 4/9 bars collected
+
+[20:33 IST] Fut: 1154.7 | PCR: 0.80
+  Day Put: +475 | Call: +543
+  Day PE-CE: -68 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WARMUP] 5/9 bars collected
+
+[20:34 IST] Fut: 1154.5 | PCR: 0.80
+  Day Put: +475 | Call: +545
+  Day PE-CE: -70 (1m: -2)
+  1m Put: +0 | Call: +2
+  [WARMUP] 6/9 bars collected
+
+[20:35 IST] Fut: 1154.5 | PCR: 0.80
+  Day Put: +476 | Call: +544
+  Day PE-CE: -68 (1m: +2)
+  1m Put: +1 | Call: -1
+  [WARMUP] 7/9 bars collected
+
+[20:36 IST] Fut: 1154.8 | PCR: 0.80
+  Day Put: +476 | Call: +546
+  Day PE-CE: -70 (1m: -2)
+  1m Put: +0 | Call: +2
+  [WARMUP] 8/9 bars collected
+
+[20:37 IST] Fut: 1154.8 | PCR: 0.80
+  Day Put: +476 | Call: +547
+  Day PE-CE: -71 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[20:38 IST] Fut: 1154.5 | PCR: 0.80
+  Day Put: +476 | Call: +549
+  Day PE-CE: -73 (1m: -2)
+  1m Put: +0 | Call: +2
+  [WAIT] Flat | Bias: BEAR
+
+[20:39 IST] Fut: 1154.2 | PCR: 0.80
+  Day Put: +479 | Call: +548
+  Day PE-CE: -69 (1m: +4)
+  1m Put: +3 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[20:40 IST] Fut: 1154.2 | PCR: 0.80
+  Day Put: +479 | Call: +546
+  Day PE-CE: -67 (1m: +2)
+  1m Put: +0 | Call: -2
+  [WAIT] Flat | Bias: BEAR
+
+[20:41 IST] Fut: 1154.3 | PCR: 0.80
+  Day Put: +480 | Call: +547
+  Day PE-CE: -67 (1m: +0)
+  1m Put: +1 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[20:42 IST] Fut: 1154.5 | PCR: 0.80
+  Day Put: +480 | Call: +544
+  Day PE-CE: -64 (1m: +3)
+  1m Put: +0 | Call: -3
+  [WAIT] Flat | Bias: BEAR
+
+[20:43 IST] Fut: 1154.3 | PCR: 0.80
+  Day Put: +480 | Call: +544
+  Day PE-CE: -64 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[20:44 IST] Fut: 1154.3 | PCR: 0.80
+  Day Put: +480 | Call: +543
+  Day PE-CE: -63 (1m: +1)
+  1m Put: +0 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[20:45 IST] Fut: 1154.2 | PCR: 0.80
+  Day Put: +483 | Call: +544
+  Day PE-CE: -61 (1m: +2)
+  1m Put: +3 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[20:46 IST] Fut: 1154.2 | PCR: 0.80
+  Day Put: +484 | Call: +544
+  Day PE-CE: -60 (1m: +1)
+  1m Put: +1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[20:47 IST] Fut: 1153.9 | PCR: 0.80
+  Day Put: +484 | Call: +543
+  Day PE-CE: -59 (1m: +1)
+  1m Put: +0 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[20:48 IST] Fut: 1154.0 | PCR: 0.81
+  Day Put: +486 | Call: +534
+  Day PE-CE: -48 (1m: +11)
+  1m Put: +2 | Call: -9
+  [WAIT] Flat | Bias: BEAR
+
+[20:49 IST] Fut: 1154.0 | PCR: 0.81
+  Day Put: +486 | Call: +527
+  Day PE-CE: -41 (1m: +7)
+  1m Put: +0 | Call: -7
+  [WAIT] Flat | Bias: BEAR
+
+[20:50 IST] Fut: 1153.9 | PCR: 0.81
+  Day Put: +488 | Call: +528
+  Day PE-CE: -40 (1m: +1)
+  1m Put: +2 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[20:51 IST] Fut: 1153.4 | PCR: 0.81
+  Day Put: +488 | Call: +526
+  Day PE-CE: -38 (1m: +2)
+  1m Put: +0 | Call: -2
+  [WAIT] Flat | Bias: BEAR
+
+[20:52 IST] Fut: 1154.0 | PCR: 0.81
+  Day Put: +491 | Call: +525
+  Day PE-CE: -34 (1m: +4)
+  1m Put: +3 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[20:53 IST] Fut: 1154.3 | PCR: 0.81
+  Day Put: +492 | Call: +523
+  Day PE-CE: -31 (1m: +3)
+  1m Put: +1 | Call: -2
+  [WAIT] Flat | Bias: BEAR
+
+[20:54 IST] Fut: 1154.3 | PCR: 0.81
+  Day Put: +492 | Call: +524
+  Day PE-CE: -32 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[20:55 IST] Fut: 1154.2 | PCR: 0.81
+  Day Put: +493 | Call: +526
+  Day PE-CE: -33 (1m: -1)
+  1m Put: +1 | Call: +2
+  [WAIT] Flat | Bias: BEAR
+
+[20:56 IST] Fut: 1154.0 | PCR: 0.81
+  Day Put: +491 | Call: +528
+  Day PE-CE: -37 (1m: -4)
+  1m Put: -2 | Call: +2
+  [WAIT] Flat | Bias: BEAR
+
+[20:57 IST] Fut: 1154.0 | PCR: 0.81
+  Day Put: +487 | Call: +528
+  Day PE-CE: -41 (1m: -4)
+  1m Put: -4 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[20:58 IST] Fut: 1153.5 | PCR: 0.81
+  Day Put: +486 | Call: +528
+  Day PE-CE: -42 (1m: -1)
+  1m Put: -1 | Call: +0
+  >> NEW ENTRY SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: -0.0 pts | Partial Done: False
+
+[20:59 IST] Fut: 1153.5 | PCR: 0.81
+  Day Put: +486 | Call: +525
+  Day PE-CE: -39 (1m: +3)
+  1m Put: +0 | Call: -3
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: -0.0 pts | Partial Done: False
+
+[21:00 IST] Fut: 1153.4 | PCR: 0.81
+  Day Put: +487 | Call: +524
+  Day PE-CE: -37 (1m: +2)
+  1m Put: +1 | Call: -1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.1 pts | Partial Done: False
+
+[21:01 IST] Fut: 1152.9 | PCR: 0.81
+  Day Put: +484 | Call: +523
+  Day PE-CE: -39 (1m: -2)
+  1m Put: -3 | Call: -1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.6 pts | Partial Done: False
+
+[21:02 IST] Fut: 1153.0 | PCR: 0.81
+  Day Put: +484 | Call: +521
+  Day PE-CE: -37 (1m: +2)
+  1m Put: +0 | Call: -2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.5 pts | Partial Done: False
+
+[21:03 IST] Fut: 1153.7 | PCR: 0.81
+  Day Put: +485 | Call: +518
+  Day PE-CE: -33 (1m: +4)
+  1m Put: +1 | Call: -3
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: -0.2 pts | Partial Done: False
+
+[21:04 IST] Fut: 1153.5 | PCR: 0.81
+  Day Put: +485 | Call: +513
+  Day PE-CE: -28 (1m: +5)
+  1m Put: +0 | Call: -5
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.0 pts | Partial Done: False
+
+[21:05 IST] Fut: 1152.8 | PCR: 0.81
+  Day Put: +484 | Call: +512
+  Day PE-CE: -28 (1m: +0)
+  1m Put: -1 | Call: -1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.7 pts | Partial Done: False
+
+[21:06 IST] Fut: 1152.7 | PCR: 0.81
+  Day Put: +486 | Call: +513
+  Day PE-CE: -27 (1m: +1)
+  1m Put: +2 | Call: +1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.9 pts | Partial Done: False
+
+[21:07 IST] Fut: 1152.7 | PCR: 0.81
+  Day Put: +482 | Call: +506
+  Day PE-CE: -24 (1m: +3)
+  1m Put: -4 | Call: -7
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.9 pts | Partial Done: False
+
+[21:08 IST] Fut: 1152.0 | PCR: 0.81
+  Day Put: +482 | Call: +498
+  Day PE-CE: -16 (1m: +8)
+  1m Put: +0 | Call: -8
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.5 pts | Partial Done: False
+
+[21:09 IST] Fut: 1152.2 | PCR: 0.81
+  Day Put: +480 | Call: +500
+  Day PE-CE: -20 (1m: -4)
+  1m Put: -2 | Call: +2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.3 pts | Partial Done: False
+
+[21:10 IST] Fut: 1152.3 | PCR: 0.81
+  Day Put: +480 | Call: +499
+  Day PE-CE: -19 (1m: +1)
+  1m Put: +0 | Call: -1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.2 pts | Partial Done: False
+
+[21:11 IST] Fut: 1152.7 | PCR: 0.81
+  Day Put: +481 | Call: +501
+  Day PE-CE: -20 (1m: -1)
+  1m Put: +1 | Call: +2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.9 pts | Partial Done: False
+
+[21:12 IST] Fut: 1152.7 | PCR: 0.81
+  Day Put: +485 | Call: +501
+  Day PE-CE: -16 (1m: +4)
+  1m Put: +4 | Call: +0
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.8 pts | Partial Done: False
+
+[21:13 IST] Fut: 1152.5 | PCR: 0.81
+  Day Put: +485 | Call: +502
+  Day PE-CE: -17 (1m: -1)
+  1m Put: +0 | Call: +1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.0 pts | Partial Done: False
+
+[21:14 IST] Fut: 1152.4 | PCR: 0.81
+  Day Put: +486 | Call: +503
+  Day PE-CE: -17 (1m: +0)
+  1m Put: +1 | Call: +1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.1 pts | Partial Done: False
+
+[21:15 IST] Fut: 1152.3 | PCR: 0.81
+  Day Put: +486 | Call: +505
+  Day PE-CE: -19 (1m: -2)
+  1m Put: +0 | Call: +2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.2 pts | Partial Done: False
+
+[21:16 IST] Fut: 1152.3 | PCR: 0.81
+  Day Put: +486 | Call: +507
+  Day PE-CE: -21 (1m: -2)
+  1m Put: +0 | Call: +2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.2 pts | Partial Done: False
+
+[21:17 IST] Fut: 1152.8 | PCR: 0.81
+  Day Put: +486 | Call: +507
+  Day PE-CE: -21 (1m: +0)
+  1m Put: +0 | Call: +0
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.8 pts | Partial Done: False
+
+[21:18 IST] Fut: 1152.8 | PCR: 0.81
+  Day Put: +486 | Call: +505
+  Day PE-CE: -19 (1m: +2)
+  1m Put: +0 | Call: -2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +0.8 pts | Partial Done: False
+
+[21:19 IST] Fut: 1152.5 | PCR: 0.81
+  Day Put: +486 | Call: +507
+  Day PE-CE: -21 (1m: -2)
+  1m Put: +0 | Call: +2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.1 pts | Partial Done: False
+
+[21:20 IST] Fut: 1152.4 | PCR: 0.81
+  Day Put: +486 | Call: +505
+  Day PE-CE: -19 (1m: +2)
+  1m Put: +0 | Call: -2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.1 pts | Partial Done: False
+
+[21:21 IST] Fut: 1151.8 | PCR: 0.81
+  Day Put: +486 | Call: +515
+  Day PE-CE: -29 (1m: -10)
+  1m Put: +0 | Call: +10
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.7 pts | Partial Done: False
+
+[21:22 IST] Fut: 1152.3 | PCR: 0.81
+  Day Put: +487 | Call: +516
+  Day PE-CE: -29 (1m: +0)
+  1m Put: +1 | Call: +1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.2 pts | Partial Done: False
+
+[21:23 IST] Fut: 1152.2 | PCR: 0.81
+  Day Put: +488 | Call: +515
+  Day PE-CE: -27 (1m: +2)
+  1m Put: +1 | Call: -1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.3 pts | Partial Done: False
+
+[21:24 IST] Fut: 1152.0 | PCR: 0.81
+  Day Put: +487 | Call: +515
+  Day PE-CE: -28 (1m: -1)
+  1m Put: -1 | Call: +0
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.5 pts | Partial Done: False
+
+[21:25 IST] Fut: 1152.0 | PCR: 0.81
+  Day Put: +489 | Call: +516
+  Day PE-CE: -27 (1m: +1)
+  1m Put: +2 | Call: +1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.5 pts | Partial Done: False
+
+[21:26 IST] Fut: 1152.0 | PCR: 0.81
+  Day Put: +487 | Call: +520
+  Day PE-CE: -33 (1m: -6)
+  1m Put: -2 | Call: +4
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.5 pts | Partial Done: False
+
+[21:27 IST] Fut: 1151.8 | PCR: 0.81
+  Day Put: +488 | Call: +518
+  Day PE-CE: -30 (1m: +3)
+  1m Put: +1 | Call: -2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.8 pts | Partial Done: False
+
+[21:28 IST] Fut: 1152.0 | PCR: 0.81
+  Day Put: +489 | Call: +520
+  Day PE-CE: -31 (1m: -1)
+  1m Put: +1 | Call: +2
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.6 pts | Partial Done: False
+
+[21:29 IST] Fut: 1151.8 | PCR: 0.81
+  Day Put: +489 | Call: +519
+  Day PE-CE: -30 (1m: +1)
+  1m Put: +0 | Call: -1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.8 pts | Partial Done: False
+
+[21:30 IST] Fut: 1151.8 | PCR: 0.81
+  Day Put: +490 | Call: +518
+  Day PE-CE: -28 (1m: +2)
+  1m Put: +1 | Call: -1
+  >> HOLDING SHORT @ 1153.5 | SL: 1155.3 | T1: 1151.0
+  >> Unrl: +1.7 pts | Partial Done: False
+
+[21:31 IST] Fut: 1152.1 | PCR: 0.81
+  Day Put: +490 | Call: +516
+  Day PE-CE: -26 (1m: +2)
+  1m Put: +0 | Call: -2
+  >> EXIT SHORT (OI_REV) @ 1152.1 | +1.4 pts (INR +3,625)
+  [WAIT] Flat | Bias: BEAR
+
+[21:32 IST] Fut: 1151.8 | PCR: 0.81
+  Day Put: +479 | Call: +516
+  Day PE-CE: -37 (1m: -11)
+  1m Put: -11 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[21:33 IST] Fut: 1152.0 | PCR: 0.81
+  Day Put: +477 | Call: +516
+  Day PE-CE: -39 (1m: -2)
+  1m Put: -2 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[21:34 IST] Fut: 1152.0 | PCR: 0.81
+  Day Put: +477 | Call: +507
+  Day PE-CE: -30 (1m: +9)
+  1m Put: +0 | Call: -9
+  [WAIT] Flat | Bias: BEAR
+
+[21:35 IST] Fut: 1151.8 | PCR: 0.81
+  Day Put: +476 | Call: +507
+  Day PE-CE: -31 (1m: -1)
+  1m Put: -1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[21:36 IST] Fut: 1151.7 | PCR: 0.81
+  Day Put: +476 | Call: +510
+  Day PE-CE: -34 (1m: -3)
+  1m Put: +0 | Call: +3
+  [WAIT] Flat | Bias: BEAR
+
+[21:37 IST] Fut: 1151.6 | PCR: 0.81
+  Day Put: +476 | Call: +510
+  Day PE-CE: -34 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[21:38 IST] Fut: 1151.7 | PCR: 0.81
+  Day Put: +476 | Call: +510
+  Day PE-CE: -34 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[21:39 IST] Fut: 1151.5 | PCR: 0.81
+  Day Put: +474 | Call: +510
+  Day PE-CE: -36 (1m: -2)
+  1m Put: -2 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[21:40 IST] Fut: 1151.4 | PCR: 0.81
+  Day Put: +472 | Call: +509
+  Day PE-CE: -37 (1m: -1)
+  1m Put: -2 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[21:41 IST] Fut: 1151.3 | PCR: 0.81
+  Day Put: +472 | Call: +512
+  Day PE-CE: -40 (1m: -3)
+  1m Put: +0 | Call: +3
+  >> NEW ENTRY SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: -0.0 pts | Partial Done: False
+
+[21:42 IST] Fut: 1151.2 | PCR: 0.81
+  Day Put: +473 | Call: +515
+  Day PE-CE: -42 (1m: -2)
+  1m Put: +1 | Call: +3
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.1 pts | Partial Done: False
+
+[21:43 IST] Fut: 1151.5 | PCR: 0.81
+  Day Put: +470 | Call: +511
+  Day PE-CE: -41 (1m: +1)
+  1m Put: -3 | Call: -4
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: -0.2 pts | Partial Done: False
+
+[21:44 IST] Fut: 1150.6 | PCR: 0.81
+  Day Put: +467 | Call: +510
+  Day PE-CE: -43 (1m: -2)
+  1m Put: -3 | Call: -1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.7 pts | Partial Done: False
+
+[21:45 IST] Fut: 1150.6 | PCR: 0.81
+  Day Put: +464 | Call: +514
+  Day PE-CE: -50 (1m: -7)
+  1m Put: -3 | Call: +4
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.7 pts | Partial Done: False
+
+[21:46 IST] Fut: 1151.4 | PCR: 0.81
+  Day Put: +465 | Call: +514
+  Day PE-CE: -49 (1m: +1)
+  1m Put: +1 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: -0.1 pts | Partial Done: False
+
+[21:47 IST] Fut: 1151.1 | PCR: 0.81
+  Day Put: +465 | Call: +514
+  Day PE-CE: -49 (1m: +0)
+  1m Put: +0 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.2 pts | Partial Done: False
+
+[21:48 IST] Fut: 1151.1 | PCR: 0.81
+  Day Put: +466 | Call: +514
+  Day PE-CE: -48 (1m: +1)
+  1m Put: +1 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.2 pts | Partial Done: False
+
+[21:49 IST] Fut: 1151.0 | PCR: 0.81
+  Day Put: +469 | Call: +515
+  Day PE-CE: -46 (1m: +2)
+  1m Put: +3 | Call: +1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.3 pts | Partial Done: False
+
+[21:50 IST] Fut: 1150.5 | PCR: 0.81
+  Day Put: +469 | Call: +520
+  Day PE-CE: -51 (1m: -5)
+  1m Put: +0 | Call: +5
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.8 pts | Partial Done: False
+
+[21:51 IST] Fut: 1150.5 | PCR: 0.80
+  Day Put: +466 | Call: +520
+  Day PE-CE: -54 (1m: -3)
+  1m Put: -3 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.8 pts | Partial Done: False
+
+[21:52 IST] Fut: 1151.0 | PCR: 0.80
+  Day Put: +463 | Call: +521
+  Day PE-CE: -58 (1m: -4)
+  1m Put: -3 | Call: +1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.3 pts | Partial Done: False
+
+[21:53 IST] Fut: 1150.9 | PCR: 0.80
+  Day Put: +463 | Call: +521
+  Day PE-CE: -58 (1m: +0)
+  1m Put: +0 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.4 pts | Partial Done: False
+
+[21:54 IST] Fut: 1150.9 | PCR: 0.80
+  Day Put: +459 | Call: +521
+  Day PE-CE: -62 (1m: -4)
+  1m Put: -4 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.4 pts | Partial Done: False
+
+[21:55 IST] Fut: 1150.8 | PCR: 0.80
+  Day Put: +458 | Call: +520
+  Day PE-CE: -62 (1m: +0)
+  1m Put: -1 | Call: -1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.5 pts | Partial Done: False
+
+[21:56 IST] Fut: 1150.5 | PCR: 0.80
+  Day Put: +456 | Call: +521
+  Day PE-CE: -65 (1m: -3)
+  1m Put: -2 | Call: +1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.8 pts | Partial Done: False
+
+[21:57 IST] Fut: 1150.8 | PCR: 0.80
+  Day Put: +456 | Call: +523
+  Day PE-CE: -67 (1m: -2)
+  1m Put: +0 | Call: +2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.5 pts | Partial Done: False
+
+[21:58 IST] Fut: 1150.7 | PCR: 0.80
+  Day Put: +456 | Call: +523
+  Day PE-CE: -67 (1m: +0)
+  1m Put: +0 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.6 pts | Partial Done: False
+
+[21:59 IST] Fut: 1150.7 | PCR: 0.80
+  Day Put: +456 | Call: +522
+  Day PE-CE: -66 (1m: +1)
+  1m Put: +0 | Call: -1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.6 pts | Partial Done: False
+
+[22:00 IST] Fut: 1150.7 | PCR: 0.80
+  Day Put: +456 | Call: +520
+  Day PE-CE: -64 (1m: +2)
+  1m Put: +0 | Call: -2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.6 pts | Partial Done: False
+
+[22:01 IST] Fut: 1151.2 | PCR: 0.80
+  Day Put: +455 | Call: +518
+  Day PE-CE: -63 (1m: +1)
+  1m Put: -1 | Call: -2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.1 pts | Partial Done: False
+
+[22:02 IST] Fut: 1151.8 | PCR: 0.80
+  Day Put: +450 | Call: +512
+  Day PE-CE: -62 (1m: +1)
+  1m Put: -5 | Call: -6
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: -0.5 pts | Partial Done: False
+
+[22:03 IST] Fut: 1151.3 | PCR: 0.80
+  Day Put: +448 | Call: +512
+  Day PE-CE: -64 (1m: -2)
+  1m Put: -2 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: -0.0 pts | Partial Done: False
+
+[22:04 IST] Fut: 1151.2 | PCR: 0.80
+  Day Put: +444 | Call: +510
+  Day PE-CE: -66 (1m: -2)
+  1m Put: -4 | Call: -2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.1 pts | Partial Done: False
+
+[22:05 IST] Fut: 1151.0 | PCR: 0.80
+  Day Put: +442 | Call: +510
+  Day PE-CE: -68 (1m: -2)
+  1m Put: -2 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.3 pts | Partial Done: False
+
+[22:06 IST] Fut: 1150.5 | PCR: 0.80
+  Day Put: +420 | Call: +499
+  Day PE-CE: -79 (1m: -11)
+  1m Put: -22 | Call: -11
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.8 pts | Partial Done: False
+
+[22:07 IST] Fut: 1150.8 | PCR: 0.80
+  Day Put: +418 | Call: +499
+  Day PE-CE: -81 (1m: -2)
+  1m Put: -2 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.5 pts | Partial Done: False
+
+[22:08 IST] Fut: 1150.4 | PCR: 0.79
+  Day Put: +421 | Call: +508
+  Day PE-CE: -87 (1m: -6)
+  1m Put: +3 | Call: +9
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.9 pts | Partial Done: False
+
+[22:09 IST] Fut: 1150.5 | PCR: 0.79
+  Day Put: +420 | Call: +510
+  Day PE-CE: -90 (1m: -3)
+  1m Put: -1 | Call: +2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.8 pts | Partial Done: False
+
+[22:10 IST] Fut: 1150.8 | PCR: 0.79
+  Day Put: +418 | Call: +510
+  Day PE-CE: -92 (1m: -2)
+  1m Put: -2 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.5 pts | Partial Done: False
+
+[22:11 IST] Fut: 1150.6 | PCR: 0.79
+  Day Put: +417 | Call: +508
+  Day PE-CE: -91 (1m: +1)
+  1m Put: -1 | Call: -2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.7 pts | Partial Done: False
+
+[22:12 IST] Fut: 1150.6 | PCR: 0.79
+  Day Put: +417 | Call: +507
+  Day PE-CE: -90 (1m: +1)
+  1m Put: +0 | Call: -1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.7 pts | Partial Done: False
+
+[22:13 IST] Fut: 1150.8 | PCR: 0.79
+  Day Put: +420 | Call: +507
+  Day PE-CE: -87 (1m: +3)
+  1m Put: +3 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.5 pts | Partial Done: False
+
+[22:14 IST] Fut: 1150.8 | PCR: 0.79
+  Day Put: +420 | Call: +507
+  Day PE-CE: -87 (1m: +0)
+  1m Put: +0 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.5 pts | Partial Done: False
+
+[22:15 IST] Fut: 1150.6 | PCR: 0.79
+  Day Put: +419 | Call: +508
+  Day PE-CE: -89 (1m: -2)
+  1m Put: -1 | Call: +1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.7 pts | Partial Done: False
+
+[22:16 IST] Fut: 1150.6 | PCR: 0.79
+  Day Put: +419 | Call: +509
+  Day PE-CE: -90 (1m: -1)
+  1m Put: +0 | Call: +1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.7 pts | Partial Done: False
+
+[22:17 IST] Fut: 1150.0 | PCR: 0.79
+  Day Put: +415 | Call: +506
+  Day PE-CE: -91 (1m: -1)
+  1m Put: -4 | Call: -3
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.3 pts | Partial Done: False
+
+[22:18 IST] Fut: 1150.7 | PCR: 0.80
+  Day Put: +417 | Call: +488
+  Day PE-CE: -71 (1m: +20)
+  1m Put: +2 | Call: -18
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +0.6 pts | Partial Done: False
+
+[22:19 IST] Fut: 1150.0 | PCR: 0.80
+  Day Put: +408 | Call: +475
+  Day PE-CE: -67 (1m: +4)
+  1m Put: -9 | Call: -13
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.3 pts | Partial Done: False
+
+[22:20 IST] Fut: 1150.0 | PCR: 0.79
+  Day Put: +390 | Call: +476
+  Day PE-CE: -86 (1m: -19)
+  1m Put: -18 | Call: +1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.2 pts | Partial Done: False
+
+[22:21 IST] Fut: 1149.8 | PCR: 0.79
+  Day Put: +387 | Call: +468
+  Day PE-CE: -81 (1m: +5)
+  1m Put: -3 | Call: -8
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.5 pts | Partial Done: False
+
+[22:22 IST] Fut: 1149.8 | PCR: 0.79
+  Day Put: +383 | Call: +464
+  Day PE-CE: -81 (1m: +0)
+  1m Put: -4 | Call: -4
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.5 pts | Partial Done: False
+
+[22:23 IST] Fut: 1150.0 | PCR: 0.79
+  Day Put: +384 | Call: +464
+  Day PE-CE: -80 (1m: +1)
+  1m Put: +1 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.3 pts | Partial Done: False
+
+[22:24 IST] Fut: 1150.0 | PCR: 0.79
+  Day Put: +386 | Call: +462
+  Day PE-CE: -76 (1m: +4)
+  1m Put: +2 | Call: -2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.3 pts | Partial Done: False
+
+[22:25 IST] Fut: 1150.2 | PCR: 0.79
+  Day Put: +379 | Call: +456
+  Day PE-CE: -77 (1m: -1)
+  1m Put: -7 | Call: -6
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.1 pts | Partial Done: False
+
+[22:26 IST] Fut: 1149.8 | PCR: 0.79
+  Day Put: +363 | Call: +457
+  Day PE-CE: -94 (1m: -17)
+  1m Put: -16 | Call: +1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.5 pts | Partial Done: False
+
+[22:27 IST] Fut: 1149.7 | PCR: 0.79
+  Day Put: +366 | Call: +443
+  Day PE-CE: -77 (1m: +17)
+  1m Put: +3 | Call: -14
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.6 pts | Partial Done: False
+
+[22:28 IST] Fut: 1149.8 | PCR: 0.79
+  Day Put: +368 | Call: +445
+  Day PE-CE: -77 (1m: +0)
+  1m Put: +2 | Call: +2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.5 pts | Partial Done: False
+
+[22:29 IST] Fut: 1149.6 | PCR: 0.79
+  Day Put: +368 | Call: +441
+  Day PE-CE: -73 (1m: +4)
+  1m Put: +0 | Call: -4
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +1.7 pts | Partial Done: False
+
+[22:30 IST] Fut: 1149.2 | PCR: 0.79
+  Day Put: +368 | Call: +440
+  Day PE-CE: -72 (1m: +1)
+  1m Put: +0 | Call: -1
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +2.1 pts | Partial Done: False
+
+[22:31 IST] Fut: 1149.1 | PCR: 0.79
+  Day Put: +366 | Call: +438
+  Day PE-CE: -72 (1m: +0)
+  1m Put: -2 | Call: -2
+  >> HOLDING SHORT @ 1151.3 | SL: 1153.0 | T1: 1148.7
+  >> Unrl: +2.2 pts | Partial Done: False
+
+[22:32 IST] Fut: 1148.5 | PCR: 0.79
+  Day Put: +351 | Call: +443
+  Day PE-CE: -92 (1m: -20)
+  1m Put: -15 | Call: +5
+  >> HOLDING SHORT @ 1151.3 | SL: 1150.5 | T1: 1148.7
+  >> Unrl: +2.8 pts | Partial Done: True
+
+[22:33 IST] Fut: 1148.1 | PCR: 0.79
+  Day Put: +351 | Call: +454
+  Day PE-CE: -103 (1m: -11)
+  1m Put: +0 | Call: +11
+  >> HOLDING SHORT @ 1151.3 | SL: 1150.5 | T1: 1148.7
+  >> Unrl: +3.2 pts | Partial Done: True
+
+[22:34 IST] Fut: 1149.0 | PCR: 0.78
+  Day Put: +348 | Call: +454
+  Day PE-CE: -106 (1m: -3)
+  1m Put: -3 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1150.1 | T1: 1148.7
+  >> Unrl: +2.3 pts | Partial Done: True
+
+[22:35 IST] Fut: 1149.0 | PCR: 0.79
+  Day Put: +350 | Call: +454
+  Day PE-CE: -104 (1m: +2)
+  1m Put: +2 | Call: +0
+  >> HOLDING SHORT @ 1151.3 | SL: 1150.1 | T1: 1148.7
+  >> Unrl: +2.3 pts | Partial Done: True
+
+[22:36 IST] Fut: 1149.0 | PCR: 0.78
+  Day Put: +347 | Call: +453
+  Day PE-CE: -106 (1m: -2)
+  1m Put: -3 | Call: -1
+  >> HOLDING SHORT @ 1151.3 | SL: 1150.1 | T1: 1148.7
+  >> Unrl: +2.3 pts | Partial Done: True
+
+[22:37 IST] Fut: 1149.6 | PCR: 0.78
+  Day Put: +347 | Call: +455
+  Day PE-CE: -108 (1m: -2)
+  1m Put: +0 | Call: +2
+  >> HOLDING SHORT @ 1151.3 | SL: 1149.9 | T1: 1148.7
+  >> Unrl: +1.7 pts | Partial Done: True
+
+[22:38 IST] Fut: 1150.2 | PCR: 0.78
+  Day Put: +342 | Call: +452
+  Day PE-CE: -110 (1m: -2)
+  1m Put: -5 | Call: -3
+  >> EXIT SHORT (TRAIL_SL) @ 1150.2 | +1.9 pts (INR +4,875)
+  [WAIT] Flat | Bias: BEAR
+
+[22:39 IST] Fut: 1150.2 | PCR: 0.78
+  Day Put: +342 | Call: +453
+  Day PE-CE: -111 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[22:40 IST] Fut: 1149.8 | PCR: 0.78
+  Day Put: +340 | Call: +454
+  Day PE-CE: -114 (1m: -3)
+  1m Put: -2 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[22:41 IST] Fut: 1149.8 | PCR: 0.78
+  Day Put: +339 | Call: +452
+  Day PE-CE: -113 (1m: +1)
+  1m Put: -1 | Call: -2
+  [WAIT] Flat | Bias: BEAR
+
+[22:42 IST] Fut: 1149.9 | PCR: 0.78
+  Day Put: +340 | Call: +451
+  Day PE-CE: -111 (1m: +2)
+  1m Put: +1 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[22:43 IST] Fut: 1149.3 | PCR: 0.78
+  Day Put: +337 | Call: +451
+  Day PE-CE: -114 (1m: -3)
+  1m Put: -3 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[22:44 IST] Fut: 1149.7 | PCR: 0.78
+  Day Put: +337 | Call: +450
+  Day PE-CE: -113 (1m: +1)
+  1m Put: +0 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[22:45 IST] Fut: 1149.7 | PCR: 0.78
+  Day Put: +337 | Call: +451
+  Day PE-CE: -114 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[22:46 IST] Fut: 1150.0 | PCR: 0.78
+  Day Put: +331 | Call: +450
+  Day PE-CE: -119 (1m: -5)
+  1m Put: -6 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[22:47 IST] Fut: 1150.0 | PCR: 0.78
+  Day Put: +332 | Call: +453
+  Day PE-CE: -121 (1m: -2)
+  1m Put: +1 | Call: +3
+  [WAIT] Flat | Bias: BEAR
+
+[22:48 IST] Fut: 1149.7 | PCR: 0.78
+  Day Put: +333 | Call: +452
+  Day PE-CE: -119 (1m: +2)
+  1m Put: +1 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[22:49 IST] Fut: 1149.7 | PCR: 0.78
+  Day Put: +334 | Call: +452
+  Day PE-CE: -118 (1m: +1)
+  1m Put: +1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[22:50 IST] Fut: 1149.8 | PCR: 0.78
+  Day Put: +334 | Call: +452
+  Day PE-CE: -118 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[22:51 IST] Fut: 1150.0 | PCR: 0.78
+  Day Put: +334 | Call: +453
+  Day PE-CE: -119 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[22:52 IST] Fut: 1150.0 | PCR: 0.78
+  Day Put: +333 | Call: +446
+  Day PE-CE: -113 (1m: +6)
+  1m Put: -1 | Call: -7
+  [WAIT] Flat | Bias: BEAR
+
+[22:53 IST] Fut: 1150.0 | PCR: 0.78
+  Day Put: +334 | Call: +446
+  Day PE-CE: -112 (1m: +1)
+  1m Put: +1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[22:54 IST] Fut: 1150.0 | PCR: 0.78
+  Day Put: +335 | Call: +447
+  Day PE-CE: -112 (1m: +0)
+  1m Put: +1 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[22:55 IST] Fut: 1150.0 | PCR: 0.78
+  Day Put: +335 | Call: +447
+  Day PE-CE: -112 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[22:56 IST] Fut: 1150.0 | PCR: 0.78
+  Day Put: +335 | Call: +447
+  Day PE-CE: -112 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[22:57 IST] Fut: 1149.3 | PCR: 0.78
+  Day Put: +334 | Call: +453
+  Day PE-CE: -119 (1m: -7)
+  1m Put: -1 | Call: +6
+  [WAIT] Flat | Bias: BEAR
+
+[22:58 IST] Fut: 1149.5 | PCR: 0.78
+  Day Put: +334 | Call: +453
+  Day PE-CE: -119 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[22:59 IST] Fut: 1149.5 | PCR: 0.78
+  Day Put: +334 | Call: +450
+  Day PE-CE: -116 (1m: +3)
+  1m Put: +0 | Call: -3
+  [WAIT] Flat | Bias: BEAR
+
+[23:00 IST] Fut: 1149.4 | PCR: 0.78
+  Day Put: +334 | Call: +449
+  Day PE-CE: -115 (1m: +1)
+  1m Put: +0 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[23:01 IST] Fut: 1149.5 | PCR: 0.78
+  Day Put: +334 | Call: +449
+  Day PE-CE: -115 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:02 IST] Fut: 1149.7 | PCR: 0.78
+  Day Put: +335 | Call: +448
+  Day PE-CE: -113 (1m: +2)
+  1m Put: +1 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[23:03 IST] Fut: 1149.8 | PCR: 0.78
+  Day Put: +334 | Call: +448
+  Day PE-CE: -114 (1m: -1)
+  1m Put: -1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:04 IST] Fut: 1149.0 | PCR: 0.78
+  Day Put: +331 | Call: +450
+  Day PE-CE: -119 (1m: -5)
+  1m Put: -3 | Call: +2
+  [WAIT] Flat | Bias: BEAR
+
+[23:05 IST] Fut: 1149.0 | PCR: 0.78
+  Day Put: +331 | Call: +449
+  Day PE-CE: -118 (1m: +1)
+  1m Put: +0 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[23:06 IST] Fut: 1149.2 | PCR: 0.78
+  Day Put: +332 | Call: +453
+  Day PE-CE: -121 (1m: -3)
+  1m Put: +1 | Call: +4
+  [WAIT] Flat | Bias: BEAR
+
+[23:07 IST] Fut: 1148.5 | PCR: 0.78
+  Day Put: +331 | Call: +454
+  Day PE-CE: -123 (1m: -2)
+  1m Put: -1 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[23:08 IST] Fut: 1148.5 | PCR: 0.78
+  Day Put: +331 | Call: +453
+  Day PE-CE: -122 (1m: +1)
+  1m Put: +0 | Call: -1
+  [WAIT] Flat | Bias: BEAR
+
+[23:09 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +332 | Call: +453
+  Day PE-CE: -121 (1m: +1)
+  1m Put: +1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:10 IST] Fut: 1148.7 | PCR: 0.78
+  Day Put: +331 | Call: +454
+  Day PE-CE: -123 (1m: -2)
+  1m Put: -1 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[23:11 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +329 | Call: +457
+  Day PE-CE: -128 (1m: -5)
+  1m Put: -2 | Call: +3
+  [WAIT] Flat | Bias: BEAR
+
+[23:12 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +328 | Call: +457
+  Day PE-CE: -129 (1m: -1)
+  1m Put: -1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:13 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +328 | Call: +458
+  Day PE-CE: -130 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[23:14 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +329 | Call: +456
+  Day PE-CE: -127 (1m: +3)
+  1m Put: +1 | Call: -2
+  [WAIT] Flat | Bias: BEAR
+
+[23:15 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +326 | Call: +456
+  Day PE-CE: -130 (1m: -3)
+  1m Put: -3 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:16 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +327 | Call: +450
+  Day PE-CE: -123 (1m: +7)
+  1m Put: +1 | Call: -6
+  [WAIT] Flat | Bias: BEAR
+
+[23:17 IST] Fut: 1149.1 | PCR: 0.78
+  Day Put: +323 | Call: +448
+  Day PE-CE: -125 (1m: -2)
+  1m Put: -4 | Call: -2
+  [WAIT] Flat | Bias: BEAR
+
+[23:18 IST] Fut: 1149.3 | PCR: 0.78
+  Day Put: +321 | Call: +450
+  Day PE-CE: -129 (1m: -4)
+  1m Put: -2 | Call: +2
+  [WAIT] Flat | Bias: BEAR
+
+[23:19 IST] Fut: 1149.3 | PCR: 0.78
+  Day Put: +320 | Call: +450
+  Day PE-CE: -130 (1m: -1)
+  1m Put: -1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:20 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +320 | Call: +450
+  Day PE-CE: -130 (1m: +0)
+  1m Put: +0 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:21 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +320 | Call: +451
+  Day PE-CE: -131 (1m: -1)
+  1m Put: +0 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[23:22 IST] Fut: 1148.2 | PCR: 0.78
+  Day Put: +318 | Call: +456
+  Day PE-CE: -138 (1m: -7)
+  1m Put: -2 | Call: +5
+  [WAIT] Flat | Bias: BEAR
+
+[23:23 IST] Fut: 1148.9 | PCR: 0.77
+  Day Put: +315 | Call: +457
+  Day PE-CE: -142 (1m: -4)
+  1m Put: -3 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[23:24 IST] Fut: 1149.0 | PCR: 0.77
+  Day Put: +316 | Call: +457
+  Day PE-CE: -141 (1m: +1)
+  1m Put: +1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:25 IST] Fut: 1148.5 | PCR: 0.77
+  Day Put: +317 | Call: +457
+  Day PE-CE: -140 (1m: +1)
+  1m Put: +1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:26 IST] Fut: 1148.8 | PCR: 0.77
+  Day Put: +315 | Call: +453
+  Day PE-CE: -138 (1m: +2)
+  1m Put: -2 | Call: -4
+  [WAIT] Flat | Bias: BEAR
+
+[23:27 IST] Fut: 1148.8 | PCR: 0.78
+  Day Put: +319 | Call: +454
+  Day PE-CE: -135 (1m: +3)
+  1m Put: +4 | Call: +1
+  [WAIT] Flat | Bias: BEAR
+
+[23:28 IST] Fut: 1149.2 | PCR: 0.78
+  Day Put: +318 | Call: +454
+  Day PE-CE: -136 (1m: -1)
+  1m Put: -1 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:29 IST] Fut: 1149.2 | PCR: 0.77
+  Day Put: +311 | Call: +454
+  Day PE-CE: -143 (1m: -7)
+  1m Put: -7 | Call: +0
+  [WAIT] Flat | Bias: BEAR
+
+[23:30 IST] Fut: 1149.4 | PCR: 0.77
+  Day Put: +309 | Call: +452
+  Day PE-CE: -143 (1m: +0)
+  1m Put: -2 | Call: -2
+  [WAIT] Flat | Bias: BEAR
+
+==========================================
+Saved 182 rows -> /home/runner/work/upstox-nifty-pece-oi/upstox-nifty-pece-oi/live_pe_ce_copper_2026-12-30.csv
+  SHORT 20:58->21:31 (OI_REV): +1.4 pts
+  SHORT 21:41->22:38 (TRAIL_SL): +1.9 pts
+Total Gross: +3.4 pts (INR +8,500 per lot)
+==========================================
