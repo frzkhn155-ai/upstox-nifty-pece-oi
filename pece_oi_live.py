@@ -11,12 +11,17 @@ import requests
 # Token is read from the UPSTOX_TOKEN env var, or from a local
 # upstox_token.txt beside this script (gitignored). Never paste it here.
 
-OPTION_EXPIRY = os.getenv("OPTION_EXPIRY") or "current_week"    # "current_week", "next_week", or "YYYY-MM-DD"
+OPTION_EXPIRY = os.getenv("OPTION_EXPIRY") or "current_week"    # "current_week", "next_week", "current_month", "next_month", or "YYYY-MM-DD"
 FUTURE_EXPIRY = os.getenv("FUTURE_EXPIRY") or "current_month"   # "current_month" or "next_month"
 FUTURE_KEY_OVERRIDE = ""          # Optional manual instrument_key (leave "" to auto-find)
 
 POLL_INTERVAL_SEC = 60            # Refresh every 60 seconds
 LOT_SIZE = 65                     # Current Nifty 50 lot size
+
+# Peak Alert settings
+ENABLE_PEAK_ALERTS = True
+PEAK_OI_MIN_STEP = 50_000         # Min step (0.5L) to trigger a new OI peak alert (0 = every tick)
+SHOW_PEAKS_EVERY_POLL = True      # Print compact peak summary line each minute
 
 # Strategy rules
 ENTRY_START = "09:30"             # Skip noisy 09:15–09:29 open
@@ -68,12 +73,11 @@ def clamp(val, lo, hi):
     return max(lo, min(hi, val))
 
 
-def fmt_lakh(val):
+def fmt_oi(val):
+    """Compact Indian OI formatting: Cr if >= 1 Cr, else L."""
+    if abs(val) >= 10_000_000:
+        return f"{val / 10_000_000:+.2f}Cr"
     return f"{val / 100_000:+.1f}L"
-
-
-def fmt_cr(val):
-    return f"{val / 10_000_000:+.2f}Cr"
 
 
 def get_script_dir():
@@ -81,6 +85,109 @@ def get_script_dir():
         return os.path.dirname(os.path.abspath(__file__))
     except NameError:
         return os.getcwd()
+
+
+# ---------------------------------------------------------------------
+# Peak Tracker Helpers (Put OI Chg, PE-CE High/Low, PCR High/Low)
+# ---------------------------------------------------------------------
+def _make_peak(val, t_str, ltp):
+    return {"val": float(val), "time": t_str, "ltp": float(ltp)}
+
+
+def init_peaks(rows):
+    """Rebuild intraday peaks from existing CSV rows (None if empty)."""
+    if not rows:
+        return None
+    r0 = rows[0]
+    peaks = {
+        "put_high": _make_peak(r0["Put OI Change (Day)"], r0["Time"], r0["Future LTP"]),
+        "pece_high": _make_peak(r0["PE-CE OI Change (Day)"], r0["Time"], r0["Future LTP"]),
+        "pece_low": _make_peak(r0["PE-CE OI Change (Day)"], r0["Time"], r0["Future LTP"]),
+        "pcr_high": _make_peak(r0["PCR Total"], r0["Time"], r0["Future LTP"]),
+        "pcr_low": _make_peak(r0["PCR Total"], r0["Time"], r0["Future LTP"]),
+    }
+    for r in rows[1:]:
+        update_and_check_peaks(peaks, r, collect_alerts=False)
+    return peaks
+
+
+def update_and_check_peaks(peaks, row, collect_alerts=True):
+    """Compare new row against session peaks, update, and return alert messages."""
+    alerts = []
+    t = row["Time"]
+    ltp = float(row["Future LTP"])
+    put_day = float(row["Put OI Change (Day)"])
+    pece_day = float(row["PE-CE OI Change (Day)"])
+    pcr = float(row["PCR Total"])
+
+    # 1. Peak Put OI Chg (Day)
+    prev = peaks["put_high"]["val"]
+    if put_day > prev + (PEAK_OI_MIN_STEP if collect_alerts else 0.0):
+        peaks["put_high"] = _make_peak(put_day, t, ltp)
+        if collect_alerts:
+            alerts.append(
+                f"NEW PEAK PUT OI CHG (Day): {fmt_oi(put_day)} "
+                f"(prev {fmt_oi(prev)}) | Fut {ltp:.1f}"
+            )
+
+    # 2. Peak PE-CE High (Bullish Extreme)
+    prev = peaks["pece_high"]["val"]
+    if pece_day > prev + (PEAK_OI_MIN_STEP if collect_alerts else 0.0):
+        peaks["pece_high"] = _make_peak(pece_day, t, ltp)
+        if collect_alerts:
+            alerts.append(
+                f"NEW PEAK PE-CE HIGH: {fmt_oi(pece_day)} "
+                f"(prev {fmt_oi(prev)}) | Fut {ltp:.1f}"
+            )
+
+    # 3. Peak PE-CE Low (Bearish Extreme)
+    prev = peaks["pece_low"]["val"]
+    if pece_day < prev - (PEAK_OI_MIN_STEP if collect_alerts else 0.0):
+        peaks["pece_low"] = _make_peak(pece_day, t, ltp)
+        if collect_alerts:
+            alerts.append(
+                f"NEW PEAK PE-CE LOW : {fmt_oi(pece_day)} "
+                f"(prev {fmt_oi(prev)}) | Fut {ltp:.1f}"
+            )
+
+    # 4. Peak PCR High
+    prev = peaks["pcr_high"]["val"]
+    if pcr > prev:
+        peaks["pcr_high"] = _make_peak(pcr, t, ltp)
+        if collect_alerts:
+            alerts.append(
+                f"NEW PEAK PCR HIGH  : {pcr:.2f} "
+                f"(prev {prev:.2f}) | Fut {ltp:.1f}"
+            )
+
+    # 5. Peak PCR Low
+    prev = peaks["pcr_low"]["val"]
+    if pcr < prev:
+        peaks["pcr_low"] = _make_peak(pcr, t, ltp)
+        if collect_alerts:
+            alerts.append(
+                f"NEW PEAK PCR LOW   : {pcr:.2f} "
+                f"(prev {prev:.2f}) | Fut {ltp:.1f}"
+            )
+
+    return alerts
+
+
+def print_peaks_summary(peaks, title="DAY PEAKS"):
+    if not peaks:
+        return
+    ph = peaks["put_high"]
+    eh = peaks["pece_high"]
+    el = peaks["pece_low"]
+    ch = peaks["pcr_high"]
+    cl = peaks["pcr_low"]
+    print(f"  [{title}]")
+    print(f"   Put High : {fmt_oi(ph['val'])} @{ph['time']} (Fut {ph['ltp']:.1f})")
+    print(f"   PE-CE Hi : {fmt_oi(eh['val'])} @{eh['time']} (Fut {eh['ltp']:.1f})")
+    print(f"   PE-CE Lo : {fmt_oi(el['val'])} @{el['time']} (Fut {el['ltp']:.1f})")
+    print(
+        f"   PCR Hi/Lo: {ch['val']:.2f}@{ch['time']} / {cl['val']:.2f}@{cl['time']}"
+    )
 
 
 def load_token():
@@ -120,41 +227,6 @@ class UpstoxClient:
             raise RuntimeError(f"API error on {path}: {payload}")
         return payload
 
-    # -----------------------------------------------------------------
-    # Resolve option expiry setting -> exact YYYY-MM-DD expiry date
-    # -----------------------------------------------------------------
-    def resolve_option_expiry(self, expiry_setting="current_week"):
-        # If exact YYYY-MM-DD date is already set, use it directly
-        if (
-            len(expiry_setting) == 10
-            and expiry_setting[4] == "-"
-            and expiry_setting[7] == "-"
-        ):
-            return expiry_setting
-
-        # Fetch all active NIFTY option contracts and read exact expiry dates
-        payload = self._get(
-            "/v2/option/contract",
-            {"instrument_key": NIFTY_INDEX_KEY},
-        )
-        items = payload.get("data") or []
-        today = datetime.now(IST).strftime("%Y-%m-%d")
-        active = sorted(
-            {
-                str(x["expiry"])[:10]
-                for x in items
-                if x.get("expiry") and str(x["expiry"])[:10] >= today
-            }
-        )
-        if not active:
-            raise RuntimeError("No active NIFTY option expiries found.")
-
-        if expiry_setting == "next_week" and len(active) >= 2:
-            return active[1]
-        if expiry_setting in ("current_week", "current_month"):
-            return active[0]
-        return expiry_setting
-
     def find_nifty_future(self, expiry="current_month"):
         payload = self._get(
             "/v2/instruments/search",
@@ -192,20 +264,59 @@ class UpstoxClient:
             "trading_symbol", chosen["instrument_key"]
         )
 
-    def fetch_option_chain_agg(self, expiry):
+    def resolve_option_expiry(self, expiry_setting="current_week"):
+        """Always resolve exact YYYY-MM-DD expiry (fixes monthly expiry weeks)."""
+        if (
+            len(expiry_setting) == 10
+            and expiry_setting[4] == "-"
+            and expiry_setting[7] == "-"
+        ):
+            return expiry_setting
+
+        payload = self._get(
+            "/v2/option/contract",
+            {"instrument_key": NIFTY_INDEX_KEY},
+        )
+        items = payload.get("data") or []
+        today = datetime.now(IST).strftime("%Y-%m-%d")
+        active = sorted(
+            {
+                str(x["expiry"])[:10]
+                for x in items
+                if x.get("expiry") and str(x["expiry"])[:10] >= today
+            }
+        )
+        if not active:
+            raise RuntimeError("No active NIFTY option expiries returned by Upstox.")
+
+        if expiry_setting in ("current_week", "current_month"):
+            return active[0]
+        if expiry_setting == "next_week":
+            return active[1] if len(active) >= 2 else active[0]
+        if expiry_setting == "next_month":
+            cur_ym = active[0][:7]
+            later = [e for e in active if e[:7] > cur_ym]
+            if later:
+                next_ym = later[0][:7]
+                next_m_exps = [e for e in later if e[:7] == next_ym]
+                return next_m_exps[-1]
+            return active[-1]
+        return expiry_setting
+
+    def fetch_option_chain_agg(self, expiry_date):
         payload = self._get(
             "/v2/option/chain",
-            {"instrument_key": NIFTY_INDEX_KEY, "expiry_date": expiry},
+            {"instrument_key": NIFTY_INDEX_KEY, "expiry_date": expiry_date},
         )
         chain = payload.get("data") or []
         if not chain:
-            raise RuntimeError(f"Empty option chain for expiry='{expiry}'.")
+            raise RuntimeError(f"Empty option chain for expiry='{expiry_date}'.")
 
         total_put_oi = 0.0
         total_put_prev = 0.0
         total_call_oi = 0.0
         total_call_prev = 0.0
-        resolved_expiry = chain[0].get("expiry", expiry)
+        resolved_expiry = chain[0].get("expiry", expiry_date)
 
         for row in chain:
             ce_md = (row.get("call_options") or {}).get("market_data") or {}
@@ -315,7 +426,6 @@ def evaluate_session(rows):
         t_hm = to_hm(r["Time"])
         ltp = r["Future LTP"]
 
-        # Rolling flags (need enough prior bars)
         has_oi_win = i + 1 >= max(CONSEC_BARS, OI_SUM_WINDOW)
         has_pcr_diff = i >= OI_SUM_WINDOW
         has_entry_lb = i >= SWING_ENTRY_LB
@@ -500,18 +610,32 @@ def evaluate_session(rows):
     return trades, pos
 
 
-def print_status(rows, trades, pos):
+def print_status(rows, trades, pos, peaks, peak_alerts):
     last = rows[-1]
     t = last["Time"]
     print(f"\n[{t} IST] Fut: {last['Future LTP']:.1f} | PCR: {last['PCR Total']:.2f}")
     print(
-        f"  Day PE-CE: {fmt_cr(last['PE-CE OI Change (Day)'])} "
-        f"(1m: {fmt_lakh(last['PE-CE OI Change'])})"
+        f"  Day Put: {fmt_oi(last['Put OI Change (Day)'])} | "
+        f"Call: {fmt_oi(last['Call OI Change (Day)'])}"
     )
     print(
-        f"  1m Put: {fmt_lakh(last['Put OI Change'])} | "
-        f"Call: {fmt_lakh(last['Call OI Change'])}"
+        f"  Day PE-CE: {fmt_oi(last['PE-CE OI Change (Day)'])} "
+        f"(1m: {fmt_oi(last['PE-CE OI Change'])})"
     )
+    print(
+        f"  1m Put: {fmt_oi(last['Put OI Change'])} | "
+        f"Call: {fmt_oi(last['Call OI Change'])}"
+    )
+
+    # Peak Alerts banner (high visibility on phone)
+    if ENABLE_PEAK_ALERTS and peak_alerts:
+        print("  " + "!" * 38)
+        for msg in peak_alerts:
+            print(f"  *** {msg}")
+        print("  " + "!" * 38)
+
+    if SHOW_PEAKS_EVERY_POLL and peaks:
+        print_peaks_summary(peaks, title="PEAKS")
 
     if len(rows) <= SWING_SL_LB:
         print(f"  [WARMUP] {len(rows)}/{SWING_SL_LB + 1} bars collected")
@@ -549,42 +673,35 @@ def main():
 
     client = UpstoxClient(token)
 
-    # ---- Resolve OPTION_EXPIRY ("current_week" / "next_week" / date) ----
-    try:
-        resolved_option_expiry = client.resolve_option_expiry(OPTION_EXPIRY)
-    except Exception as e:
-        print(f"ERROR: Could not resolve option expiry '{OPTION_EXPIRY}': {e}")
-        return
-
-    # ---- Resolve FUTURE instrument ----
     if FUTURE_KEY_OVERRIDE.strip():
         future_key = FUTURE_KEY_OVERRIDE.strip()
         future_sym = future_key
     else:
         try:
-            try:
-                future_key, future_sym = client.find_nifty_future(FUTURE_EXPIRY)
-            except RuntimeError:
-                # After monthly expiry, "current_month" has no future left.
-                if FUTURE_EXPIRY != "current_month":
-                    raise
-                future_key, future_sym = client.find_nifty_future("next_month")
-        except Exception as e:
-            print(f"ERROR: Could not resolve NIFTY future: {e}")
-            return
+            future_key, future_sym = client.find_nifty_future(FUTURE_EXPIRY)
+        except RuntimeError:
+            # After monthly expiry, "current_month" has no future left.
+            if FUTURE_EXPIRY != "current_month":
+                raise
+            future_key, future_sym = client.find_nifty_future("next_month")
+
+    resolved_opt_expiry = client.resolve_option_expiry(OPTION_EXPIRY)
 
     today_str = datetime.now(IST).strftime("%Y-%m-%d")
     csv_path = os.path.join(get_script_dir(), f"live_pe_ce_{today_str}.csv")
     rows = load_csv_rows(csv_path)
+    peaks = init_peaks(rows)
 
     print("=" * 42)
     print(f"UPSTOX LIVE PE-CE | {today_str} IST")
-    print(f"Opt Exp : {OPTION_EXPIRY} -> {resolved_option_expiry}")
+    print(f"Opt Exp : {resolved_opt_expiry} ('{OPTION_EXPIRY}')")
     print(f"Future  : {future_sym}")
     print(f"Key     : {future_key}")
     print(f"CSV     : {os.path.basename(csv_path)}")
+    print(f"Alerts  : Put Peak | PE-CE Hi/Lo | PCR Hi/Lo")
     if rows:
         print(f"Resumed : {len(rows)} rows")
+        print_peaks_summary(peaks, title="RESUMED PEAKS")
     print("=" * 42)
 
     open_hm = to_hm("09:15")
@@ -607,8 +724,7 @@ def main():
                 break
 
             try:
-                # Use the resolved exact expiry date
-                oc = client.fetch_option_chain_agg(resolved_option_expiry)
+                oc = client.fetch_option_chain_agg(resolved_opt_expiry)
                 fut_ltp, fut_oi = client.fetch_future_quote(future_key)
 
                 if fut_oi_baseline is None:
@@ -647,9 +763,18 @@ def main():
                 else:
                     rows.append(new_row)
 
+                # Update peaks (silent on very first bar of the day)
+                if peaks is None:
+                    peaks = init_peaks(rows)
+                    peak_alerts = []
+                else:
+                    peak_alerts = update_and_check_peaks(
+                        peaks, new_row, collect_alerts=True
+                    )
+
                 save_csv_rows(csv_path, rows)
                 trades, pos = evaluate_session(rows)
-                print_status(rows, trades, pos)
+                print_status(rows, trades, pos, peaks, peak_alerts)
 
             except RuntimeError as e:
                 print(f"[{hhmm}] API ERROR: {e}")
@@ -658,7 +783,9 @@ def main():
             except Exception as e:
                 print(f"[{hhmm}] ERROR: {e}")
 
-            sleep_s = max(5, POLL_INTERVAL_SEC - (datetime.now(IST).second % POLL_INTERVAL_SEC))
+            sleep_s = max(
+                5, POLL_INTERVAL_SEC - (datetime.now(IST).second % POLL_INTERVAL_SEC)
+            )
             time.sleep(sleep_s)
 
     except KeyboardInterrupt:
@@ -669,6 +796,7 @@ def main():
         trades, _ = evaluate_session(rows)
         print("\n" + "=" * 42)
         print(f"Saved {len(rows)} rows -> {csv_path}")
+        print_peaks_summary(peaks, title="FINAL DAY PEAKS")
         if trades:
             total = sum(tr["pts"] for tr in trades)
             for tr in trades:

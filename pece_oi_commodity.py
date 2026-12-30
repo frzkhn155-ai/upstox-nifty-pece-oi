@@ -100,7 +100,7 @@ def set_scale(first_price, prev_total_oi):
 
 
 # MCX option OI is far smaller than NIFTY's, so show plain numbers.
-core.fmt_lakh = core.fmt_cr = lambda v: f"{v:+,.0f}"
+core.fmt_oi = lambda v: f"{v:+,.0f}"
 
 
 def main():
@@ -164,7 +164,7 @@ def main():
                 }]
                 core.save_csv_rows(path, rows)
                 set_scale(rows[0]["Future LTP"], oc["prev_total"])
-                core.print_status(rows, *core.evaluate_session(rows))
+                core.print_status(rows, *core.evaluate_session(rows), None, [])
             except Exception as e:
                 print(f"[{hhmm}] ERROR: {e}")
                 if "401" in str(e):

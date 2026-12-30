@@ -36,7 +36,8 @@ CSV for the day is written next to the script: `live_pe_ce_YYYY-MM-DD.csv` (resu
 
 ### Tunables (top of script)
 
-- `OPTION_EXPIRY` — `current_week` / `next_week` / `YYYY-MM-DD`
+- `OPTION_EXPIRY` — `current_week` / `next_week` / `current_month` / `next_month` / `YYYY-MM-DD`
+- `ENABLE_PEAK_ALERTS`, `PEAK_OI_MIN_STEP`, `SHOW_PEAKS_EVERY_POLL` — day peaks for Put OI change, PE-CE and PCR
 - `FUTURE_EXPIRY` — `current_month` / `next_month`
 - `POLL_INTERVAL_SEC`, `LOT_SIZE`, consecutive-bar / swing lookbacks, SL clamps, max trades/day
 

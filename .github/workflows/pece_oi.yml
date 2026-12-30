@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       option_expiry:
-        description: 'current_week, next_week, or YYYY-MM-DD'
+        description: 'current_week, next_week, current_month, next_month, or YYYY-MM-DD'
         type: string
         required: true
         default: 'current_week'
